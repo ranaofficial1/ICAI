@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About SICASA | ICAI Bengaluru Branch (SIRC)</title>
+  <meta name="description"
+    content="About SICASA, the students wing of SIRC of ICAI, its activities and the ICAI Bengaluru Branch (SIRC) managing committee 2026-27." />
+  <link rel="stylesheet" href="assests/css/theme.css" />
+  <link rel="stylesheet" href="assests/css/fonts.css" />
+  <link rel="stylesheet" href="assests/css/base.css" />
+  <style id="page-css">
+    /* ===== Office Bearers ===== */
+    .ap-ob {
+      background: var(--paper)
+    }
+
+    .ap-ob2 {
+      background: #fff
+    }
+
+    .ap-ob .ap-head {
+      max-width: 64ch;
+      margin-bottom: 10px
+    }
+
+    .ap-ob .ap-head h2 {
+      font: 700 clamp(1.7rem, 2.6vw, 2.25rem)/1.15 var(--display);
+      color: var(--blue);
+      margin: 8px 0 0;
+      letter-spacing: -.02em
+    }
+
+    .ob-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 64px
+    }
+
+    .ob-p {
+      display: grid;
+      grid-template-columns: 168px minmax(0, 1fr);
+      gap: 26px;
+      align-items: start;
+      padding: 34px 0;
+      border-top: 1px solid var(--line)
+    }
+
+    .ob-chair {
+      grid-column: 1/-1;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 36px;
+      padding: 38px 0 42px
+    }
+
+    .ob-ph {
+      position: relative;
+      aspect-ratio: 1/1.12;
+      border-radius: 22px;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--blue), var(--blue-2));
+      box-shadow: 0 10px 26px rgba(44, 58, 146, .18)
+    }
+
+    .ob-ph::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 5px;
+      background: var(--saffron)
+    }
+
+    .ob-ini {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font: 700 2.6rem var(--display);
+      letter-spacing: .02em
+    }
+
+    .ob-chair .ob-ini {
+      font-size: 3.6rem
+    }
+
+    .ob-ph img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top
+    }
+
+    .ob-role {
+      margin: 2px 0 0;
+      font: 700 .8rem var(--body);
+      color: var(--saffron-ink)
+    }
+
+    .ob-tx h3 {
+      font: 700 1.3rem/1.25 var(--display);
+      color: var(--blue);
+      margin: 6px 0 14px;
+      letter-spacing: -.01em
+    }
+
+    .ob-chair .ob-tx h3 {
+      font-size: 1.85rem
+    }
+
+    .ob-ct {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 9px
+    }
+
+    .ob-ct li {
+      display: grid;
+      grid-template-columns: 20px minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+      color: var(--ink);
+      font-size: .95rem;
+      line-height: 1.5
+    }
+
+    .ob-ct svg {
+      width: 18px;
+      height: 18px;
+      margin-top: 3px;
+      color: var(--saffron-ink)
+    }
+
+    .ob-ct a {
+      color: var(--ink);
+      text-decoration: none;
+      overflow-wrap: anywhere
+    }
+
+    .ob-ct a:hover {
+      color: var(--blue);
+      text-decoration: underline
+    }
+
+    @media (max-width:980px) {
+      .ob-list {
+        grid-template-columns: 1fr
+      }
+
+      .ob-chair {
+        grid-template-columns: 200px minmax(0, 1fr)
+      }
+    }
+
+    @media (max-width:560px) {
+
+      .ob-p,
+      .ob-chair {
+        grid-template-columns: 1fr;
+        gap: 18px
+      }
+
+      .ob-ph {
+        width: 150px
+      }
+
+      .ob-chair .ob-ph {
+        width: 190px
+      }
+    }
+  
+    /* ===== Office Bearers page v3 (mc2-*) : no cards, same visual language as About ===== */
+    #mc-ob,#mc-cm{scroll-margin-top:84px}
+    .mc2-lead,.mc2-com{position:relative;isolation:isolate}
+    .mc2-chip{display:inline-flex;align-items:center;gap:9px;font:700 .8rem var(--body);color:var(--blue);background:#fff;border:1px solid var(--sky-2);padding:7px 14px 7px 12px;border-radius:99px}
+    .mc2-chip i{width:8px;height:8px;border-radius:50%;background:var(--saffron);box-shadow:0 0 0 4px rgba(179, 99, 13,.2)}
+    .mc2-grad{background:linear-gradient(100deg,var(--saffron) 0%,#f4b266 55%,var(--saffron) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+    .mc2-sh{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:56px}
+    .mc2-sh h2,.mc2-side h2{font:800 clamp(2.1rem,4.2vw,3.5rem)/1.04 var(--display);letter-spacing:-.03em;margin:0;color:var(--night);text-wrap:balance}
+
+    /* Photo treatment: enhanced colour, soft light, fallback initials */
+    .mc2-ph{position:relative;display:block;overflow:hidden;background:linear-gradient(150deg,#d9e6fb,#efe6fa);isolation:isolate}
+    .mc2-ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.1),transparent 30%,rgba(23, 29, 82,.28))}
+    .mc2-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;filter:contrast(1.08) saturate(1.12) brightness(1.04);image-rendering:auto}
+    .mc2-ini{position:absolute;inset:0;display:grid;place-items:center;font:800 2.6rem var(--display);color:var(--blue);opacity:.5}
+
+    /* Leader spotlight */
+    .mc2-lead{background:var(--paper);padding:56px 0 0}
+    .mc2-dots{position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(44, 58, 146,.1) 1px,transparent 1.3px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse 60% 70% at 20% 40%,#000 10%,transparent 75%);mask-image:radial-gradient(ellipse 60% 70% at 20% 40%,#000 10%,transparent 75%)}
+    .mc2-spot{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(40px,6vw,88px);align-items:center;padding-bottom:88px}
+    .mc2-arch{position:relative;margin:0;max-width:430px;width:100%}
+    .mc2-glow{position:absolute;z-index:-1;inset:-8% -12% -6% -10%;border-radius:50%;background:conic-gradient(from 210deg,rgba(179, 99, 13,.3),rgba(52, 70, 174,.28),rgba(122,75,176,.2),rgba(179, 99, 13,.3));filter:blur(46px)}
+    .mc2-arch::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:2px solid var(--saffron);border-radius:220px 220px 36px 36px;opacity:.55}
+    .mc2-ph-arch{aspect-ratio:4/5;border-radius:220px 220px 36px 36px;border:6px solid #fff;box-shadow:0 38px 64px -30px rgba(44, 58, 146,.55)}
+    .mc2-ph-arch .mc2-ini{font-size:5rem}
+    .mc2-role{margin:0;font:700 .82rem var(--body);color:var(--saffron-ink)}
+    .mc2-spot-tx h3{font:800 clamp(2rem,3.8vw,3.2rem)/1.06 var(--display);letter-spacing:-.025em;color:var(--night);margin:12px 0 26px}
+    .mc2-ct{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+    .mc2-ct li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;align-items:center;color:#3a4866;line-height:1.5}
+    .mc2-ct i{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--sky);color:var(--blue)}
+    .mc2-ct svg{width:18px;height:18px}
+    .mc2-ct a{color:var(--night);font-weight:600;text-decoration:none;word-break:break-word}
+    .mc2-ct a:hover{color:var(--saffron-ink);text-decoration:underline;text-underline-offset:4px}
+    .mc2-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .mc2-bp{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:99px;background:var(--saffron);color:#1b1002;font:700 1rem var(--body);text-decoration:none;box-shadow:0 12px 30px -10px rgba(179, 99, 13,.8)}
+    .mc2-bp svg{width:18px;height:18px}
+    .mc2-cp{display:inline-flex;align-items:center;gap:9px;padding:13px 20px;border-radius:99px;border:1.5px solid var(--sky-2);background:#fff;color:var(--blue);font:700 .95rem var(--body);cursor:pointer}
+    .mc2-cp svg{width:17px;height:17px}
+    .mc2-cp:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+    .mc2-cp.is-done{background:var(--green);border-color:var(--green);color:#fff}
+
+    /* Dark band with the other three office bearers */
+
+    /* The three other office bearers: arch portraits (same shape as the chairperson) */
+    .mc2-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,72px)}
+    .mc2-m{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+    .mc2-arch2{position:relative;width:min(100%,280px);margin:0 0 24px}
+    .mc2-arch2::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:2px solid rgba(179, 99, 13,.7);border-radius:220px 220px 32px 32px}
+    .mc2-ph-arch2{aspect-ratio:4/5;border-radius:220px 220px 32px 32px;border:6px solid #fff;box-shadow:0 34px 56px -30px rgba(44, 58, 146,.55)}
+    .mc2-ph-arch2 .mc2-ini{font-size:3.6rem}
+    .mc2-band{position:relative;padding:0 0 104px}
+    .mc2-m h3{font:800 clamp(1.05rem,1.5vw,1.28rem)/1.2 var(--display);letter-spacing:-.015em;color:var(--night);margin:0 0 12px;white-space:nowrap}
+    .mc2-m .mc2-ct{display:inline-grid;text-align:left;max-width:100%}
+    .mc2-m .mc2-ct li{color:#3a4866;font-size:.95rem;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start}
+    .mc2-m .mc2-ct li:nth-child(-n+2){align-items:center}
+    .mc2-m .mc2-ct i{width:34px;height:34px;border-radius:10px;background:var(--sky);color:var(--blue)}
+    .mc2-m .mc2-ct a{color:var(--night)}
+    .mc2-m .mc2-ct a:hover{color:var(--saffron-ink)}
+
+    /* Committee: filter chips + open portraits (no boxes) */
+    .mc2-com{background:#fff;padding:96px 0 110px}
+    .mc2-chead{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;max-width:680px;margin:0 auto 34px}
+    .mc2-chead h2{font:800 clamp(2.1rem,4.2vw,3.5rem)/1.04 var(--display);letter-spacing:-.03em;margin:0;color:var(--night)}
+    .mc2-chead p{margin:0;color:var(--muted);font-size:1.05rem}
+    .mc2-filter{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 0 56px}
+    .mc2-filter button{display:inline-flex;align-items:center;gap:10px;padding:11px 22px;border-radius:99px;border:1.5px solid var(--sky-2);background:#fff;color:var(--night);font:700 .98rem var(--body);cursor:pointer}
+    .mc2-filter button b{display:grid;place-items:center;min-width:26px;height:26px;border-radius:99px;background:var(--sky);color:var(--blue);font-size:.8rem}
+    .mc2-filter button:hover{border-color:var(--blue)}
+    .mc2-filter button.is-on{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 12px 24px -10px rgba(44, 58, 146,.6)}
+    .mc2-filter button.is-on b{background:var(--saffron);color:#fff}
+    .mc2-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:72px clamp(32px,5vw,76px);align-items:start}
+    .mc2-p{position:relative;display:flex;flex-direction:row;align-items:center;gap:clamp(24px,3vw,40px)}
+    .mc2-pb{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0;flex:1}
+    .mc2-p.is-hide{display:none}
+    .mc2-pf{position:relative;width:clamp(190px,21vw,250px);flex:none;margin:0 14px 14px 0}
+    .mc2-pf::before{content:"";position:absolute;inset:16px -14px -14px 16px;border-radius:30px 30px 30px 120px;background:linear-gradient(150deg,#ffe0bb,#dbe6fb)}
+    .mc2-pp{aspect-ratio:4/5;width:100%;border-radius:30px 30px 30px 120px;border:5px solid #fff;box-shadow:0 26px 44px -26px rgba(44, 58, 146,.55)}
+    .mc2-pp .mc2-ini{font-size:4rem}
+    .mc2-pp img{transition:transform .6s}
+    .mc2-tag{display:inline-block;padding:6px 13px;border-radius:99px;font:700 .72rem var(--body);}
+    .mc2-tag-sicasa{background:#f1eaf9;color:#7a4bb0}
+    .mc2-tag-committee{background:#e4f4ea;color:#1e8a4c}
+    .mc2-p h3{position:relative;font:800 1.2rem/1.25 var(--display);letter-spacing:-.02em;color:var(--night);margin:4px 0 8px;padding-bottom:12px}
+    .mc2-p h3::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:44px;border-radius:3px;background:var(--saffron)}
+    .mc2-p .mc2-ct{gap:11px}
+    .mc2-p .mc2-ct li{font-size:.93rem;align-items:start}
+    .mc2-p .mc2-ct li:nth-child(-n+2){align-items:center}
+    :is(.mc2-filter button,.mc2-ct a):focus-visible{outline:3px solid var(--saffron);outline-offset:3px}
+
+    /* Hero right side: team at a glance (no photos) */
+    .mc4-g{position:relative;isolation:isolate;width:min(100%,440px);margin-left:auto;padding:30px 30px 14px;border-radius:30px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 40px 70px -34px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.25);color:#fff;overflow:hidden}
+    .mc4-arc{position:absolute;z-index:-1;border-radius:50%;border:1px solid rgba(255,255,255,.14)}
+    .mc4-arc.a1{width:340px;height:340px;right:-120px;top:-130px}
+    .mc4-arc.a2{width:220px;height:220px;right:-60px;top:-70px;border-color:rgba(179, 99, 13,.4)}
+    .mc4-k{margin:0 0 24px;font:700 .75rem var(--body);color:#ffc98f}
+    .mc4-total{display:flex;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.18)}
+    .mc4-total b{font:800 6.6rem/.85 var(--display);letter-spacing:-.06em;background:linear-gradient(180deg,#fff 10%,#ffc98f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+    .mc4-total span{font-size:1.02rem;line-height:1.5;color:#DEE2EE}
+    .mc4-rows{list-style:none;margin:0;padding:0}
+    .mc4-rows li+li{border-top:1px solid rgba(255,255,255,.12)}
+    .mc4-rows a{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr) 20px;grid-template-areas:"n l ar" ". bar bar";column-gap:14px;row-gap:10px;align-items:center;padding:18px 4px;color:#fff;text-decoration:none;border-radius:12px}
+    .mc4-n{grid-area:n;font:800 2rem/1 var(--display);letter-spacing:-.03em;color:#fff}
+    .mc4-l{grid-area:l;font:700 1.05rem var(--display);display:flex;flex-direction:column;gap:2px}
+    .mc4-l small{font:400 .86rem var(--body);color:#b9c8e6}
+    .mc4-rows a svg{grid-area:ar;color:#ffc98f}
+    .mc4-bar{grid-area:bar;display:block;height:4px;border-radius:4px;background:rgba(255,255,255,.14);position:relative;overflow:hidden}
+    .mc4-bar::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:4px;background:linear-gradient(90deg,var(--saffron),#ffc98f);transform-origin:left}
+    .mc4-b2::after{background:linear-gradient(90deg,#7fb2ff,#b8d4ff)}
+    .mc4-b3::after{background:linear-gradient(90deg,#6fdc9c,#b4f0cd)}
+    .mc4-rows a:hover .mc4-n{color:#ffc98f}
+    .mc4-rows a:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+
+    @media (max-width:1024px){
+      .mc2-spot{grid-template-columns:1fr;gap:64px}
+      .mc2-arch{margin-inline:auto 0;margin-left:18px}
+    }
+    @media (max-width:760px){
+      .mc2-lead{padding-top:36px}.mc2-spot{padding-bottom:64px}
+    }
+
+    @media (max-width:900px){.mc2-grid{grid-template-columns:1fr;gap:56px}}
+    @media (max-width:560px){.mc2-p{flex-direction:column;align-items:flex-start}.mc2-pf{width:min(100%,280px)}}
+    /* Hero right side: team at a glance (no photos) */
+    .mc4-g{position:relative;isolation:isolate;width:min(100%,440px);margin-left:auto;padding:30px 30px 14px;border-radius:30px;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 40px 70px -34px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.25);color:#fff;overflow:hidden}
+    .mc4-arc{position:absolute;z-index:-1;border-radius:50%;border:1px solid rgba(255,255,255,.14)}
+    .mc4-arc.a1{width:340px;height:340px;right:-120px;top:-130px}
+    .mc4-arc.a2{width:220px;height:220px;right:-60px;top:-70px;border-color:rgba(179, 99, 13,.4)}
+    .mc4-k{margin:0 0 24px;font:700 .75rem var(--body);color:#ffc98f}
+    .mc4-total{display:flex;align-items:center;gap:20px;padding-bottom:24px;border-bottom:1px solid rgba(255,255,255,.18)}
+    .mc4-total b{font:800 6.6rem/.85 var(--display);letter-spacing:-.06em;background:linear-gradient(180deg,#fff 10%,#ffc98f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+    .mc4-total span{font-size:1.02rem;line-height:1.5;color:#DEE2EE}
+    .mc4-rows{list-style:none;margin:0;padding:0}
+    .mc4-rows li+li{border-top:1px solid rgba(255,255,255,.12)}
+    .mc4-rows a{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr) 20px;grid-template-areas:"n l ar" ". bar bar";column-gap:14px;row-gap:10px;align-items:center;padding:18px 4px;color:#fff;text-decoration:none;border-radius:12px}
+    .mc4-n{grid-area:n;font:800 2rem/1 var(--display);letter-spacing:-.03em;color:#fff}
+    .mc4-l{grid-area:l;font:700 1.05rem var(--display);display:flex;flex-direction:column;gap:2px}
+    .mc4-l small{font:400 .86rem var(--body);color:#b9c8e6}
+    .mc4-rows a svg{grid-area:ar;color:#ffc98f}
+    .mc4-bar{grid-area:bar;display:block;height:4px;border-radius:4px;background:rgba(255,255,255,.14);position:relative;overflow:hidden}
+    .mc4-bar::after{content:"";position:absolute;inset:0;width:var(--w);border-radius:4px;background:linear-gradient(90deg,var(--saffron),#ffc98f);transform-origin:left}
+    .mc4-b2::after{background:linear-gradient(90deg,#7fb2ff,#b8d4ff)}
+    .mc4-b3::after{background:linear-gradient(90deg,#6fdc9c,#b4f0cd)}
+    .mc4-rows a:hover .mc4-n{color:#ffc98f}
+    .mc4-rows a:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+
+    @media (max-width:1024px){.mc4-g{margin:0 auto}.mc2-trio{grid-template-columns:1fr;row-gap:56px}.mc2-m h3{white-space:normal}}
+    @media (max-width:760px){.mc2-com{padding:60px 0 72px}}
+
+    /* Motion: the page has a global no-animation rule, so these opt back in (same approach as About) */
+    @media (prefers-reduced-motion:no-preference){
+      .ap2-js .mc2-rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1) var(--d,0s),transform .8s cubic-bezier(.2,.8,.2,1) var(--d,0s)!important}
+      .ap2-js .mc2-rv.in{opacity:1;transform:none}
+      .mc2-glow{animation:mc2Spin 28s linear infinite!important}
+      .mc2-ib,.mc2-cp,.mc2-bp,.mc2-rn,.mc2-filter button,.mc2-ph-row,.mc2-ct a,.mc2-rm{transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .25s!important}
+      .mc2-bp:hover,.mc2-ib:hover{transform:translateY(-3px)}
+      .mc2-p.is-pop{animation:mc2Pop .5s cubic-bezier(.2,.8,.2,1) both!important}
+      .mc2-pp img,.mc2-p h3::after{transition:transform .6s,width .4s!important}
+      .mc2-p:hover .mc2-pp img{transform:scale(1.06)}
+      .mc2-p:hover h3::after{width:84px}
+      .mc4-bar::after{animation:mc4Fill 1.4s cubic-bezier(.2,.8,.2,1) .8s both!important}
+      .mc4-rows a{transition:transform .25s,background .25s!important}
+      .mc4-rows a:hover{transform:translateX(4px);background:rgba(255,255,255,.06)}
+      .mc4-rows a:hover svg{transform:translateX(4px)}
+      .mc4-rows svg{transition:transform .25s!important}
+    }
+    @keyframes mc4Fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    @keyframes mc2Bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+    @keyframes mc2Spin{to{transform:rotate(360deg)}}
+    @keyframes mc2Pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  
+    /* ===== SICASA About (v2: no cards) ===== */
+        .sc-ic{width:24px;height:24px;flex:none}
+    .sc-title{margin:0;font:700 clamp(1.7rem,2.8vw,2.3rem)/1.15 var(--display);letter-spacing:-.02em;color:var(--blue)}
+    .section.sc-intro,.section.sc-act,.section.sc-com{padding:52px 0}
+    .sc-intro{background:var(--paper)}
+    .sc-act{background:#fff}
+    .sc-intro{background:var(--paper)}
+    .sc-big{margin:0;max-width:none;font:700 clamp(1.6rem,3.1vw,2.35rem)/1.15 var(--display);letter-spacing:-.02em;color:var(--blue)}
+    .sc-big::before{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--saffron);margin-bottom:16px}
+    .sc-lead{margin:24px 0 0;max-width:none;padding:18px 26px;border-left:5px solid var(--saffron);border-radius:0 16px 16px 0;background:linear-gradient(90deg,var(--saffron-soft),rgba(253,241,228,.25));font:600 1.05rem/1.6 var(--display);color:var(--blue)}
+    .sc-plain{margin-top:22px;max-width:none}
+    .sc-plain p{margin:0 0 14px;font-size:1rem;line-height:1.7;color:var(--ink)}
+    .sc-plain p:last-child{margin-bottom:0}
+    .sc-head{margin-bottom:26px}
+    .sc-kicker{display:block;margin:0 0 10px;font:700 .95rem var(--body);color:var(--saffron-ink)}
+    .sc-bgp{background:var(--paper)}
+    @media (min-width:900px){.sc-title{white-space:nowrap}}
+    .sc-sub{margin:12px 0 24px;max-width:78ch;line-height:1.7;color:var(--muted)}
+    .sc-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    .sc-t{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;font:700 .98rem/1.3 var(--display);background:var(--bg);color:var(--fg)}
+    .sc-t .sc-ic{box-sizing:content-box;padding:9px;border-radius:11px;background:#fff;color:var(--fg)}
+    .c1{--bg:#e3edfc;--fg:#3446AE}.c2{--bg:#fdeede;--fg:#a8550a}.c3{--bg:#e2f5ea;--fg:#17743f}.c4{--bg:#efe7f9;--fg:#6a3d9e}
+    .c5{--bg:#fde6ec;--fg:#b0294f}.c6{--bg:#e0f4f4;--fg:#0d6a6a}.c7{--bg:#fff3cf;--fg:#7d5b00}.c8{--bg:#e6e9fd;--fg:#2e3a9e}
+    
+    .sc-pt{position:relative;overflow:hidden;aspect-ratio:4/5;border-radius:28px 28px 28px 6px;background:linear-gradient(150deg,var(--a),var(--b));box-shadow:0 14px 28px rgba(44, 58, 146,.16)}
+    .sc-pt::before{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 105% -5%,rgba(255,255,255,.16) 0 2px,transparent 2px 26px)}
+    .sc-pt::after{content:"";position:absolute;right:18px;bottom:18px;width:14px;height:14px;border-radius:50%;background:var(--saffron);box-shadow:0 0 0 5px rgba(255,255,255,.22)}
+    .sc-in{position:absolute;left:18px;bottom:10px;font:800 5.2rem/1 var(--display);letter-spacing:-.04em;color:rgba(255,255,255,.92)}
+    .sc-pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
+    .sc-pn{padding-top:14px}
+    .sc-pr{margin:0;font:700 .86rem var(--body);color:var(--saffron-ink)}
+    .sc-pn h3{margin:4px 0 0;font:700 1.18rem/1.25 var(--display);color:var(--blue);letter-spacing:-.01em}
+    .sc-chair{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;align-items:center;margin-bottom:44px;padding-bottom:44px;border-bottom:1px solid var(--line)}
+    .sc-chair .sc-pn{padding:0}
+    .sc-chair .sc-pr{font-size:1rem}
+    .sc-chair .sc-pn h3{font-size:clamp(1.9rem,3.2vw,2.7rem);line-height:1.1;margin-top:8px}
+    .sc-chair .sc-in{font-size:7rem}
+    .sc-grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 24px}
+    .sc-ex{grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 18px}
+    .sc-ex .sc-in{font-size:3.2rem;left:12px}
+    .sc-ex .sc-pn h3{font-size:1rem}
+    @media (max-width:1100px){.sc-ex{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media (max-width:1024px){.sc-grid{grid-template-columns:1fr;gap:22px}.sc-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.sc-grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width:700px){.sc-chair{grid-template-columns:1fr;gap:20px}.sc-chair .sc-pt{max-width:300px}}
+    @media (max-width:560px){.sc-tiles{grid-template-columns:1fr}.sc-text{padding-left:20px}.sc-in{font-size:4rem}}
+</style>
+  <script src="assests/js/site-config.js"></script>
+<link rel="stylesheet" href="assests/css/header.css" />
+  </head>
+
+<body>
+  <script src="assests/js/layout.js" data-part="header"></script>
+
+  <main id="main">
+    <section class="ap-hero" id="ap-hero" aria-labelledby="ap-h">
+      <div class="ap-bg" aria-hidden="true">
+        <span class="ap-blob b1"></span><span class="ap-blob b2"></span><span class="ap-blob b3"></span><span class="ap-grid-bg"></span><span class="ap-spot"></span>
+      </div>
+      <div class="wrap ap-hero-grid">
+        <div class="ap-hero-copy">
+          <ol class="ap-crumb ap-rv" style="--d:.05s" aria-label="Breadcrumb">
+            <li><a href="Bengaluru_ICAI_WebPortal_Homepage_v35.html">Home</a></li>
+            <li><a href="Bengaluru_ICAI_AboutUs_v1.html">About</a></li>
+            <li aria-current="page">SICASA</li>
+          </ol>
+          <span class="ap-chip ap-rv" style="--d:.15s"><i class="ap-dot" aria-hidden="true"></i>ICAI Bengaluru Branch (SIRC) &middot; SICASA 2026-27</span>
+          <h1 id="ap-h"><span class="ap-line"><span style="--d:.25s">About</span></span> <span class="ap-line"><span class="ap-grad" style="--d:.4s">SICASA</span></span></h1>
+          <p class="ap-rotor ap-rv" style="--d:.55s">Built for <span class="ap-rotor-w" data-words="learning,networking,leadership,growth">learning</span></p>
+          <p class="ap-lede ap-rv" style="--d:.65s">The students wing of the Southern India Regional Council of ICAI, run from the ICAI Bengaluru Branch (SIRC).</p>
+          <div class="ap-cta ap-rv" style="--d:.8s">
+            <a class="ap-btn ap-btn-p" href="#sc-mc" data-magnet>Meet the team
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <a class="ap-btn ap-btn-g" href="#sc-do" data-magnet>What we do</a>
+          </div>
+        </div>
+<div class="mc4-g ap-rv" style="--d:.35s"><span class="mc4-arc a1" aria-hidden="true"></span><span class="mc4-arc a2" aria-hidden="true"></span><p class="mc4-k">The team at a glance</p><div class="mc4-total"><b>15</b><span>Students leading SICASA<br>Term 2026-27</span></div><ul class="mc4-rows"><li><a href="#sc-mc"><span class="mc4-n">09</span><span class="mc4-l">Office Bearers<small>Vice Chairperson to Seminar Co-ordinators</small></span><i class="mc4-bar " style="--w:60%"></i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="#sc-ex"><span class="mc4-n">06</span><span class="mc4-l">Executive Members<small>Managing Committee 2026-27</small></span><i class="mc4-bar mc4-b2" style="--w:40%"></i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="#sc-do"><span class="mc4-n">08</span><span class="mc4-l">Activity types<small>Organized by the ICAI Bengaluru Branch (SIRC)</small></span><i class="mc4-bar mc4-b3" style="--w:53%"></i><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></div></div>
+      </div>
+      <svg class="ap-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V34C220 6 460 0 720 20s500 38 720 4V70Z" fill="#F7F8FC" /></svg>
+    </section>
+
+    <section class="section sc-intro" aria-labelledby="sc-who">
+      <div class="wrap">
+        <h2 class="sc-big" id="sc-who">Southern India Chartered Accountants Students Association</h2>
+        <p class="sc-lead">Southern India Chartered Accountants Students Association (SICASA) is the students wing of the Southern India Regional Council of The Institute of Chartered Accountants of India (SIRC of ICAI).</p>
+        <div class="sc-plain">
+          <p>SICASA provides students a platform to learn and to build SICASA as a strong platform for the students' future growth. It's a platform for students to build networking and a social circle, and to sharpen leadership skills by participating in the various activities conducted by SICASA.</p>
+          <p>SICASA provides a channel of communication with the Institute for quick resolution of student related matters.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sc-act" aria-labelledby="sc-do">
+      <div class="wrap">
+        <h2 class="sc-title" id="sc-do">What SICASA at the ICAI Bengaluru Branch (SIRC) organizes</h2>
+        <p class="sc-sub">SICASA at the ICAI Bengaluru Branch (SIRC) organizes lectures, seminars, workshops and conferences, conducts sports events, youth and other cultural activities, and organizes trips and tours to industrial organizations and to places of historical and educational importance.</p>
+        <ul class="sc-tiles"><li class="sc-t c1"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg><span>Lectures</span></li><li class="sc-t c2"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></svg><span>Seminars</span></li><li class="sc-t c3"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg><span>Workshops</span></li><li class="sc-t c4"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 3 7h18Z"/></svg><span>Conferences</span></li><li class="sc-t c5"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.7V17c0 .6-.5 1-1.2 1.2C7.8 18.5 7 20 7 22"/><path d="M14 14.7V17c0 .6.5 1 1.2 1.2 1 .3 1.8 1.8 1.8 3.8"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg><span>Sports events</span></li><li class="sc-t c6"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/><path d="M19 15v4"/><path d="M17 17h4"/></svg><span>Youth and cultural activities</span></li><li class="sc-t c7"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l7-4v18"/><path d="M19 21V11l-7-4"/><path d="M9 9v.01M9 13v.01M9 17v.01"/></svg><span>Trips and tours to industrial organizations</span></li><li class="sc-t c8"><svg class="sc-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span>Trips and tours to places of historical and educational importance</span></li></ul>
+      </div>
+    </section>
+
+    <section class="section sc-com sc-bgp" aria-labelledby="sc-mc">
+      <div class="wrap">
+        <div class="sc-head"><span class="sc-kicker">Student leadership</span>
+          <h2 class="sc-title" id="sc-mc">SICASA Managing Committee 2026-27</h2>
+        </div>
+        <article class="sc-p sc-chair"><div class="sc-pt" style="--a:#2C3A92;--b:#2f6fd6"><span class="sc-in" aria-hidden="true">KS</span><img src="/assests/sicsa/kavya.jpeg" alt="Kavya Shree M R" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Vice Chairperson</p><h3>Kavya Shree M R</h3></div></article>
+        <div class="sc-grid4"><article class="sc-p"><div class="sc-pt" style="--a:#3b2a8f;--b:#7a4bb0"><span class="sc-in" aria-hidden="true">SM</span><img src="/assests/sicsa/Sumant.jpeg" alt="Sumant M Desai" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Secretary</p><h3>Sumant M Desai</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#0a5c6e;--b:#1f9aa8"><span class="sc-in" aria-hidden="true">SR</span><img src="/assests/sicsa/Srivatsa.jpeg" alt="Srivatsa R Bhat" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Treasurer</p><h3>Srivatsa R Bhat</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#A65A0A;--b:#B3630D"><span class="sc-in" aria-hidden="true">HM</span><img src="/assests/sicsa/Hemanth.jpeg" alt="Hemanth M S" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Special and Innovation Head</p><h3>Hemanth M S</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#145c3a;--b:#2fa866"><span class="sc-in" aria-hidden="true">SM</span><img src="/assests/sicsa/Shriraksha.jpeg" alt="Shriraksha M A" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Seminar Co-ordinator</p><h3>Shriraksha M A</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#7a1f4d;--b:#d1487f"><span class="sc-in" aria-hidden="true">ND</span><img src="/assests/sicsa/Nitisha.jpeg" alt="Nitisha Das" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">CGT Secretary</p><h3>Nitisha Das</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#2C3A92;--b:#2f6fd6"><span class="sc-in" aria-hidden="true">SS</span><img src="/assests/sicsa/Sahana.jpeg" alt="Sahana S" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Public Relation Officer</p><h3>Sahana S</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#3b2a8f;--b:#7a4bb0"><span class="sc-in" aria-hidden="true">GV</span><img src="/assests/sicsa/Gowtham.jpeg" alt="Gowtham V" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Sports Co-ordinator</p><h3>Gowtham V</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#0a5c6e;--b:#1f9aa8"><span class="sc-in" aria-hidden="true">VM</span><img src="/assests/sicsa/Varakala.jpeg" alt="Varakala Manavi Sai" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Seminar Co-ordinator</p><h3>Varakala Manavi Sai</h3></div></article></div>
+      </div>
+    </section>
+
+    <section class="section sc-com" aria-labelledby="sc-ex">
+      <div class="wrap">
+        <div class="sc-head"><h2 class="sc-title" id="sc-ex">Executive Members</h2></div>
+        <div class="sc-grid4 sc-ex"><article class="sc-p"><div class="sc-pt" style="--a:#A65A0A;--b:#B3630D"><span class="sc-in" aria-hidden="true">BS</span><img src="/assests/sicsa/Bharath.jpeg" alt="Bharath S" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Executive Member</p><h3>Bharath S</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#145c3a;--b:#2fa866"><span class="sc-in" aria-hidden="true">SS</span><img src="/assests/sicsa/Suman.jpeg" alt="Suman S K" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Executive Member</p><h3>Suman S K</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#7a1f4d;--b:#d1487f"><span class="sc-in" aria-hidden="true">CR</span><img src="/assests/sicsa/chaya.jpeg" alt="Chaya Ranganath" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Executive Member</p><h3>Chaya Ranganath</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#2C3A92;--b:#2f6fd6"><span class="sc-in" aria-hidden="true">CS</span><img src="/assests/sicsa/Chandan Srinivas.jpeg" alt="Chandan Srinivas" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Executive Member</p><h3>Chandan Srinivas</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#3b2a8f;--b:#7a4bb0"><span class="sc-in" aria-hidden="true">HT</span><img src="/assests/sicsa/Harshini.jpeg" alt="Harshini T Singh" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Executive Member</p><h3>Harshini T Singh</h3></div></article><article class="sc-p"><div class="sc-pt" style="--a:#0a5c6e;--b:#1f9aa8"><span class="sc-in" aria-hidden="true">CS</span><img src="/assests/sicsa/Chinmaya.png" alt="Chinmaya S Alli" loading="lazy" onerror="this.style.display='none'"></div><div class="sc-pn"><p class="sc-pr">Executive Member</p><h3>Chinmaya S Alli</h3></div></article></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assests/js/layout.js" data-part="footer"></script>
+
+  <script>
+    (function () {
+      var items = [].slice.call(document.querySelectorAll(".nav-item:not(.nav-plain)"));
+      function closeAll(except) {
+        items.forEach(function (it) {
+          if (it !== except) {
+            it.classList.remove("open");
+            it.querySelector(".nav-btn").setAttribute(
+              "aria-expanded",
+              "false",
+            );
+          }
+        });
+      }
+      items.forEach(function (it) {
+        var b = it.querySelector(".nav-btn");
+        b.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var open = !it.classList.contains("open");
+          closeAll(it);
+          it.classList.toggle("open", open);
+          b.setAttribute("aria-expanded", open);
+        });
+        it.addEventListener("mouseenter", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            closeAll(it);
+            it.classList.add("open");
+            b.setAttribute("aria-expanded", "true");
+          }
+        });
+        it.addEventListener("mouseleave", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            it.classList.remove("open");
+            b.setAttribute("aria-expanded", "false");
+          }
+        });
+      });
+      document.addEventListener("click", function () {
+        closeAll(null);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeAll(null);
+          closeMenu();
+        }
+      });
+
+      var sBtn = document.getElementById("searchBtn"),
+        sPanel = document.getElementById("searchPanel");
+      if (sBtn) sBtn.addEventListener("click", function () {
+        var o = sPanel.classList.toggle("open");
+        sBtn.setAttribute("aria-expanded", o);
+        if (o) document.getElementById("q").focus();
+      });
+
+      var mm = document.getElementById("mobileMenu");
+      function closeMenu() {
+        mm.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      document
+        .getElementById("menuBtn")
+        .addEventListener("click", function () {
+          mm.classList.add("open");
+          document.body.style.overflow = "hidden";
+          document.getElementById("menuClose").focus();
+        });
+      document
+        .getElementById("menuClose")
+        .addEventListener("click", closeMenu);
+      mm.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") closeMenu();
+      });
+
+      [].forEach.call(document.querySelectorAll(".tabs"), function (list) {
+        var tabs = [].slice.call(list.querySelectorAll(".tab"));
+        function select(t) {
+          tabs.forEach(function (x) {
+            var on = x === t;
+            x.setAttribute("aria-selected", on);
+            x.tabIndex = on ? 0 : -1;
+            document.getElementById(x.getAttribute("aria-controls")).hidden =
+              !on;
+          });
+        }
+        tabs.forEach(function (t, i) {
+          t.addEventListener("click", function () {
+            select(t);
+          });
+          t.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+              var n =
+                tabs[
+                (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) %
+                tabs.length
+                ];
+              select(n);
+              n.focus();
+            }
+          });
+        });
+      });
+      [].forEach.call(document.querySelectorAll("[data-tab]"), function (a) {
+        a.addEventListener("click", function () {
+          document.getElementById(a.getAttribute("data-tab")).click();
+        });
+      });
+
+    })();
+  </script>
+  <script>
+    (function () {
+      document.addEventListener("click", function (e) {
+        var t = e.target.closest && e.target.closest(".sub-tg"); if (!t) return;
+        e.preventDefault(); var li = t.parentNode, o = li.classList.toggle("is-open"); t.setAttribute("aria-expanded", o ? "true" : "false");
+      });
+    })();
+  </script>
+  <script>
+    /* About hero: rotating word, cursor spotlight, parallax/tilt, magnetic buttons */
+    (function () {
+      var hero = document.getElementById("ap-hero"); if (!hero) return;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      var visible = true;
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(hero);
+      }
+
+      /* rotating word */
+      var w = hero.querySelector(".ap-rotor-w");
+      if (w && !reduce) {
+        var words = (w.getAttribute("data-words") || "").split(","), i = 0;
+        if (words.length > 1) {
+          setInterval(function () {
+            if (!visible) return;
+            w.classList.add("out");
+            setTimeout(function () { i = (i + 1) % words.length; w.textContent = words[i]; w.classList.remove("out"); }, 350);
+          }, 2600);
+        }
+      }
+
+      /* CTA buttons: smooth scroll to the section (page-level smooth scroll is off in this file) */
+      var ctas = hero.querySelectorAll('.ap-cta a[href^="#"]');
+      for (var c = 0; c < ctas.length; c++) ctas[c].addEventListener("click", function (e) {
+        var t = document.querySelector(this.getAttribute("href")); if (!t) return;
+        e.preventDefault();
+        t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true });
+      });
+
+      if (reduce || !fine) return;
+
+      /* spotlight + parallax follow the pointer */
+      var raf = 0, mx = 0, my = 0, nx = 0, ny = 0;
+      function apply() {
+        raf = 0;
+        hero.style.setProperty("--mx", mx + "px"); hero.style.setProperty("--my", my + "px");
+        hero.style.setProperty("--nx", nx.toFixed(3)); hero.style.setProperty("--ny", ny.toFixed(3));
+      }
+      hero.addEventListener("pointermove", function (e) {
+        var r = hero.getBoundingClientRect();
+        mx = e.clientX - r.left; my = e.clientY - r.top;
+        nx = (mx / r.width - .5) * 2; ny = (my / r.height - .5) * 2;
+        hero.classList.add("is-live");
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+      hero.addEventListener("pointerleave", function () {
+        hero.classList.remove("is-live"); nx = 0; ny = 0;
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+
+      /* magnetic buttons */
+      var btns = hero.querySelectorAll("[data-magnet]");
+      for (var b = 0; b < btns.length; b++) (function (el) {
+        el.addEventListener("pointermove", function (e) {
+          var r = el.getBoundingClientRect();
+          el.style.transform = "translate(" + ((e.clientX - r.left - r.width / 2) * .22).toFixed(1) + "px," + ((e.clientY - r.top - r.height / 2) * .35).toFixed(1) + "px)";
+        });
+        el.addEventListener("pointerleave", function () { el.style.transform = ""; });
+      })(btns[b]);
+    })();
+  </script>
+  <script>
+    /* Office Bearers: reveal, filter with live count, copy email */
+    (function () {
+      var els = [].slice.call(document.querySelectorAll(".mc2-rv"));
+      var live = document.documentElement.classList.contains("ap2-js");
+      if (!live || !("IntersectionObserver" in window)) { els.forEach(function (n) { n.classList.add("in"); }); }
+      else {
+        var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }); }, { threshold: .12, rootMargin: "0px 0px -6% 0px" });
+        els.forEach(function (n) { io.observe(n); });
+      }
+      var btns = document.querySelectorAll(".mc2-filter button"), rows = document.querySelectorAll(".mc2-p"), cnt = document.getElementById("mc-count");
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          var f = b.getAttribute("data-f"), n = 0;
+          btns.forEach(function (x) { var on = x === b; x.classList.toggle("is-on", on); x.setAttribute("aria-pressed", on ? "true" : "false"); });
+          rows.forEach(function (r) {
+            var show = f === "all" || r.getAttribute("data-t") === f;
+            r.classList.toggle("is-hide", !show);
+            if (show) { n++; r.classList.add("in"); r.classList.remove("is-pop"); void r.offsetWidth; r.classList.add("is-pop"); }
+          });
+          if (cnt) cnt.textContent = (n < 10 ? "0" : "") + n;
+        });
+      });
+    })();
+  </script>
+</body>
+
+</html>

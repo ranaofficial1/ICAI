@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ITT Results | ICAI Bengaluru Branch (SIRC)</title>
+  <meta name="description"
+    content="ICITSS Information Technology (ITT) Module 2 results, batch 1061, held on 11.10.2022, at the ICAI Bengaluru Branch (SIRC)." />
+  <link rel="stylesheet" href="assests/css/theme.css" />
+  <link rel="stylesheet" href="assests/css/fonts.css" />
+  <link rel="stylesheet" href="assests/css/base.css" />
+  <script src="assests/js/site-config.js"></script>
+
+  <link rel="stylesheet" href="assests/css/about-v3.css" />
+<link rel="stylesheet" href="assests/css/epay.css" />
+<link rel="stylesheet" href="assests/css/itt.css" />
+<style id="res-css">
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rsl{padding:40px 0 72px}
+.res-head{margin:0 0 8px}
+.res-head h2{margin:0;font:800 clamp(1.8rem,3.4vw,2.7rem)/1.1 var(--display);letter-spacing:-.03em;color:var(--blue)}
+.res-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:26px 0 34px;padding:0}
+.res-stats>div{display:flex;flex-direction:column-reverse;gap:6px;padding:4px 24px 4px 26px;border-left:1px solid rgba(44, 58, 146,.22)}
+.res-stats>div:first-child{padding-left:0;border-left:0}
+.res-stats dd{margin:0;font:800 clamp(2.4rem,4.4vw,3.8rem)/1 var(--display);letter-spacing:-.04em;color:var(--night);font-variant-numeric:tabular-nums}
+.res-stats>div:nth-child(2) dd{color:var(--saffron-ink)}
+.res-stats dt{font:700 .78rem var(--body);color:var(--muted)}
+.res-tools{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;justify-content:space-between;scroll-margin-top:110px}
+.res-search{position:relative;flex:1 1 340px;max-width:520px;display:block}
+.res-search svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--blue);pointer-events:none}
+.res-search input{width:100%;padding:15px 18px 15px 50px;border:1.5px solid var(--sky-2);border-radius:99px;background:#fff;font:600 1rem var(--body);color:var(--ink);outline:0;box-shadow:0 14px 28px -20px rgba(44, 58, 146,.5)}
+.res-search input:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(44, 58, 146,.12)}
+.res-sort{display:flex;flex-wrap:wrap;gap:8px}
+.res-sb{font:700 .9rem var(--body);padding:10px 16px;border-radius:99px;border:1.5px solid rgba(44, 58, 146,.35);background:transparent;color:var(--blue);cursor:pointer}
+.res-sb:hover{background:#fff}
+.res-sb.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.res-count{margin:18px 0 6px;font:700 .92rem var(--body);color:var(--muted)}
+.res-wrap{margin-top:26px;overflow-x:auto}
+.res-t{width:100%;table-layout:fixed;border-collapse:collapse;font-family:var(--body)}
+.res-t thead th:nth-child(1){width:64px}
+.res-t thead th:nth-child(2){width:200px}
+.res-t thead th:nth-child(4){width:200px}
+.res-t tbody th{overflow-wrap:anywhere}
+.res-t caption{text-align:left;padding:0 0 10px;font:800 1.15rem var(--display);letter-spacing:-.02em;color:var(--saffron-ink)}
+.res-t thead th{text-align:left;padding:10px 14px;font:700 .74rem var(--body);color:var(--muted);border-top:2px solid var(--blue);border-bottom:1px solid rgba(44, 58, 146,.3)}
+.res-t td,.res-t tbody th{padding:12px 14px;border-bottom:1px solid rgba(44, 58, 146,.14);text-align:left;font-weight:600;color:var(--ink)}
+.res-t tbody tr{transition:background .2s}
+.res-t tbody tr:hover{background:rgba(255,255,255,.75)}
+.res-n{width:56px;color:var(--soft)!important;font-variant-numeric:tabular-nums}
+.res-reg{white-space:nowrap;font-variant-numeric:tabular-nums;color:#3a4866!important}
+.res-nm{font-weight:700!important;color:var(--night)!important;}
+.res-reg-s{display:none;margin-top:2px;font:600 .8rem var(--body);letter-spacing:.02em;color:var(--soft);text-transform:none}
+.res-scin{display:block}
+.res-bar{flex:1;height:8px;border-radius:99px;background:rgba(44, 58, 146,.12);overflow:hidden}
+.res-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--blue-2),#3446AE)}
+.res-sc b{display:block;font:800 1.25rem var(--display);color:var(--blue);font-variant-numeric:tabular-nums}
+.res-top .res-bar i{background:linear-gradient(90deg,var(--saffron),#f4b266)}
+.res-top .res-sc b{color:var(--saffron-ink)}
+.res-top .res-nm::after{content:"Top score";margin-left:10px;padding:3px 9px;border-radius:99px;font:700 .68rem var(--body);color:#7a3f04;background:var(--saffron-soft);border:1px solid rgba(179, 99, 13,.5);vertical-align:2px}
+.res-empty{margin:26px 0 0;padding:14px 0 14px 18px;border-left:4px solid var(--saffron);font:700 1rem var(--body);color:var(--night)}
+.res-foot{margin-top:40px}
+@media(max-width:860px){
+  .res-stats{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:26px}
+  .res-stats>div:nth-child(3){padding-left:0;border-left:0}
+}
+@media(max-width:640px){
+  .rsl{padding:28px 0 52px}
+  .res-n,.res-reg,.res-t thead .res-n,.res-t thead .res-reg{display:none}
+  .res-reg-s{display:block}
+  .res-t thead th:nth-child(4){width:34%}
+  .res-t td,.res-t tbody th{padding:12px 8px}
+  .res-top .res-nm::after{display:table;margin:6px 0 0}
+  .res-scin{gap:10px}
+}
+</style>
+<link rel="stylesheet" href="assests/css/header.css" />
+  </head>
+
+<body>
+  <script src="assests/js/layout.js" data-part="header"></script>
+
+  <main id="main">
+<section class="ap-hero" id="ap-hero" aria-labelledby="ap-h">
+      <div class="ap-bg" aria-hidden="true"><span class="ap-blob b1"></span><span class="ap-blob b2"></span><span class="ap-blob b3"></span><span class="ap-grid-bg"></span><span class="ap-spot"></span></div>
+      <div class="wrap ap-hero-grid">
+        <div class="ap-hero-copy">
+          <ol class="ap-crumb ap-rv" style="--d:.05s" aria-label="Breadcrumb"><li><a href="/index.html">Home</a></li><li><a href="https://bangaloreicai.org/student/training">Information Technology Training</a></li><li aria-current="page">Results</li></ol>
+          <span class="ap-chip ap-rv" style="--d:.15s"><i class="ap-dot" aria-hidden="true"></i>Batch 1061 &middot; Re-Module 2</span>
+          <h1 id="ap-h"><span class="ap-line"><span style="--d:.25s">Information Technology</span></span> <span class="ap-line"><span class="ap-grad" style="--d:.4s">Results</span></span></h1>
+          <p class="ap-lede ap-rv" style="--d:.55s">Module 2 held on 11.10.2022, search your name or registration number</p>
+          <div class="ap-cta ap-rv" style="--d:.7s">
+            <a class="ap-btn ap-btn-p" href="#res-find" data-magnet>Find your result <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg></a>
+            <a class="ap-btn ap-btn-g" href="/certificate.html" data-magnet>ITT certificate <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+          </div>
+        </div>
+      </div>
+      <svg class="ap-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V34C220 6 460 0 720 20s500 38 720 4V70Z" fill="#ECEEF8" /></svg>
+    </section>
+
+<section class="mdl rsl" id="mdl" aria-label="ITT Module 2 results"><div class="wrap">
+  <header class="res-head">
+    <span class="mdl-eye">Module 2 held on 11.10.2022</span>
+    <h2>Batch 1061, Re-Module 2</h2>
+  </header>
+
+  <dl class="res-stats">
+    <div><dd>45</dd><dt>Students</dt></div>
+    <div><dd>42</dd><dt>Highest score</dt></div>
+    <div><dd>33.0</dd><dt>Average score</dt></div>
+    <div><dd>18</dd><dt>Scored 35 or more</dt></div>
+  </dl>
+
+  <div class="res-tools" id="res-find">
+    <label class="res-search"><span class="sr-only">Search by name or registration number</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="resQ" type="search" placeholder="Search by name or registration number" autocomplete="off"></label>
+    <div class="res-sort" role="group" aria-label="Sort results">
+      <button type="button" class="res-sb on" data-sort="orig" aria-pressed="true">Original order</button>
+      <button type="button" class="res-sb" data-sort="high" aria-pressed="false">Highest score first</button>
+      <button type="button" class="res-sb" data-sort="name" aria-pressed="false">Name A to Z</button>
+    </div>
+  </div>
+  <p class="res-count" id="resCount" aria-live="polite">Showing all 45 students</p>
+
+  <div class="res-wrap"><table class="res-t" data-list>
+<caption>Re-Module 2, list 1</caption>
+<thead><tr><th class="res-n" scope="col">#</th><th class="res-reg" scope="col">Registration No.</th><th scope="col">Student name</th><th scope="col" class="res-sc">Module 2 marks</th></tr></thead>
+<tbody>
+<tr class="res-r" data-name="aishwarya r" data-reg="sro0824664" data-m="38" data-i="0"><td class="res-n">1</td><td class="res-reg">SRO0824664</td><th scope="row" class="res-nm">AISHWARYA R<span class="res-reg-s">SRO0824664</span></th><td class="res-sc"><div class="res-scin"><b>38</b></div></td></tr>
+<tr class="res-r" data-name="anshika agrawal" data-reg="sro0761603" data-m="30" data-i="1"><td class="res-n">2</td><td class="res-reg">SRO0761603</td><th scope="row" class="res-nm">ANSHIKA AGRAWAL<span class="res-reg-s">SRO0761603</span></th><td class="res-sc"><div class="res-scin"><b>30</b></div></td></tr>
+<tr class="res-r" data-name="arundhati k" data-reg="sro0822128" data-m="35" data-i="2"><td class="res-n">3</td><td class="res-reg">SRO0822128</td><th scope="row" class="res-nm">ARUNDHATI K<span class="res-reg-s">SRO0822128</span></th><td class="res-sc"><div class="res-scin"><b>35</b></div></td></tr>
+<tr class="res-r" data-name="charan raj" data-reg="sro0824907" data-m="29" data-i="3"><td class="res-n">4</td><td class="res-reg">SRO0824907</td><th scope="row" class="res-nm">CHARAN RAJ<span class="res-reg-s">SRO0824907</span></th><td class="res-sc"><div class="res-scin"><b>29</b></div></td></tr>
+<tr class="res-r" data-name="chetan j rawal" data-reg="sro0821725" data-m="36" data-i="4"><td class="res-n">5</td><td class="res-reg">SRO0821725</td><th scope="row" class="res-nm">CHETAN J RAWAL<span class="res-reg-s">SRO0821725</span></th><td class="res-sc"><div class="res-scin"><b>36</b></div></td></tr>
+<tr class="res-r" data-name="gopu lal c" data-reg="sro0819824" data-m="36" data-i="5"><td class="res-n">6</td><td class="res-reg">SRO0819824</td><th scope="row" class="res-nm">GOPU LAL C<span class="res-reg-s">SRO0819824</span></th><td class="res-sc"><div class="res-scin"><b>36</b></div></td></tr>
+<tr class="res-r" data-name="goutham b p" data-reg="sro0528777" data-m="37" data-i="6"><td class="res-n">7</td><td class="res-reg">SRO0528777</td><th scope="row" class="res-nm">GOUTHAM B P<span class="res-reg-s">SRO0528777</span></th><td class="res-sc"><div class="res-scin"><b>37</b></div></td></tr>
+<tr class="res-r" data-name="gowdham s" data-reg="sro0823388" data-m="36" data-i="7"><td class="res-n">8</td><td class="res-reg">SRO0823388</td><th scope="row" class="res-nm">GOWDHAM S<span class="res-reg-s">SRO0823388</span></th><td class="res-sc"><div class="res-scin"><b>36</b></div></td></tr>
+<tr class="res-r" data-name="harish kumar s" data-reg="sro0607806" data-m="39" data-i="8"><td class="res-n">9</td><td class="res-reg">SRO0607806</td><th scope="row" class="res-nm">HARISH KUMAR S<span class="res-reg-s">SRO0607806</span></th><td class="res-sc"><div class="res-scin"><b>39</b></div></td></tr>
+<tr class="res-r" data-name="harshita n jain" data-reg="sro0709028" data-m="37" data-i="9"><td class="res-n">10</td><td class="res-reg">SRO0709028</td><th scope="row" class="res-nm">Harshita N Jain<span class="res-reg-s">SRO0709028</span></th><td class="res-sc"><div class="res-scin"><b>37</b></div></td></tr>
+<tr class="res-r res-top" data-name="indira s" data-reg="sro0721106" data-m="42" data-i="10"><td class="res-n">11</td><td class="res-reg">SRO0721106</td><th scope="row" class="res-nm">Indira S<span class="res-reg-s">SRO0721106</span></th><td class="res-sc"><div class="res-scin"><b>42</b></div></td></tr>
+<tr class="res-r" data-name="kaveri v" data-reg="sro0825037" data-m="37" data-i="11"><td class="res-n">12</td><td class="res-reg">SRO0825037</td><th scope="row" class="res-nm">KAVERI V<span class="res-reg-s">SRO0825037</span></th><td class="res-sc"><div class="res-scin"><b>37</b></div></td></tr>
+<tr class="res-r" data-name="leema mary s" data-reg="sro0823350" data-m="31" data-i="12"><td class="res-n">13</td><td class="res-reg">SRO0823350</td><th scope="row" class="res-nm">LEEMA MARY S<span class="res-reg-s">SRO0823350</span></th><td class="res-sc"><div class="res-scin"><b>31</b></div></td></tr>
+<tr class="res-r" data-name="mancholla vidya sagar" data-reg="sro0714043" data-m="34" data-i="13"><td class="res-n">14</td><td class="res-reg">SRO0714043</td><th scope="row" class="res-nm">Mancholla Vidya Sagar<span class="res-reg-s">SRO0714043</span></th><td class="res-sc"><div class="res-scin"><b>34</b></div></td></tr>
+<tr class="res-r" data-name="manoj v" data-reg="sro0821869" data-m="31" data-i="14"><td class="res-n">15</td><td class="res-reg">SRO0821869</td><th scope="row" class="res-nm">MANOJ V<span class="res-reg-s">SRO0821869</span></th><td class="res-sc"><div class="res-scin"><b>31</b></div></td></tr>
+<tr class="res-r" data-name="maryam" data-reg="sro0707688" data-m="37" data-i="15"><td class="res-n">16</td><td class="res-reg">SRO0707688</td><th scope="row" class="res-nm">MARYAM<span class="res-reg-s">SRO0707688</span></th><td class="res-sc"><div class="res-scin"><b>37</b></div></td></tr>
+<tr class="res-r" data-name="momtaj laskar" data-reg="ero0280347" data-m="28" data-i="16"><td class="res-n">17</td><td class="res-reg">ERO0280347</td><th scope="row" class="res-nm">MOMTAJ LASKAR<span class="res-reg-s">ERO0280347</span></th><td class="res-sc"><div class="res-scin"><b>28</b></div></td></tr>
+<tr class="res-r" data-name="nihar rajiv tambralli" data-reg="sro0719666" data-m="35" data-i="17"><td class="res-n">18</td><td class="res-reg">SRO0719666</td><th scope="row" class="res-nm">NIHAR RAJIV TAMBRALLI<span class="res-reg-s">SRO0719666</span></th><td class="res-sc"><div class="res-scin"><b>35</b></div></td></tr>
+<tr class="res-r" data-name="nivedh m nikunjam" data-reg="sro0819828" data-m="30" data-i="18"><td class="res-n">19</td><td class="res-reg">SRO0819828</td><th scope="row" class="res-nm">NIVEDH M NIKUNJAM<span class="res-reg-s">SRO0819828</span></th><td class="res-sc"><div class="res-scin"><b>30</b></div></td></tr>
+<tr class="res-r" data-name="prajwal g r" data-reg="sro0570589" data-m="39" data-i="19"><td class="res-n">20</td><td class="res-reg">SRO0570589</td><th scope="row" class="res-nm">PRAJWAL G R<span class="res-reg-s">SRO0570589</span></th><td class="res-sc"><div class="res-scin"><b>39</b></div></td></tr>
+<tr class="res-r" data-name="pravalika" data-reg="sro0808808" data-m="27" data-i="20"><td class="res-n">21</td><td class="res-reg">SRO0808808</td><th scope="row" class="res-nm">PRAVALIKA<span class="res-reg-s">SRO0808808</span></th><td class="res-sc"><div class="res-scin"><b>27</b></div></td></tr>
+<tr class="res-r" data-name="rahul v" data-reg="sro0822147" data-m="33" data-i="21"><td class="res-n">22</td><td class="res-reg">SRO0822147</td><th scope="row" class="res-nm">RAHUL V<span class="res-reg-s">SRO0822147</span></th><td class="res-sc"><div class="res-scin"><b>33</b></div></td></tr>
+<tr class="res-r" data-name="rakshitha r hegde" data-reg="sro0818850" data-m="34" data-i="22"><td class="res-n">23</td><td class="res-reg">SRO0818850</td><th scope="row" class="res-nm">RAKSHITHA R HEGDE<span class="res-reg-s">SRO0818850</span></th><td class="res-sc"><div class="res-scin"><b>34</b></div></td></tr>
+<tr class="res-r" data-name="ranjitha r hegde" data-reg="sro0818849" data-m="34" data-i="23"><td class="res-n">24</td><td class="res-reg">SRO0818849</td><th scope="row" class="res-nm">RANJITHA R HEGDE<span class="res-reg-s">SRO0818849</span></th><td class="res-sc"><div class="res-scin"><b>34</b></div></td></tr>
+<tr class="res-r" data-name="renuka s arsid" data-reg="sro0729514" data-m="34" data-i="24"><td class="res-n">25</td><td class="res-reg">SRO0729514</td><th scope="row" class="res-nm">RENUKA S ARSID<span class="res-reg-s">SRO0729514</span></th><td class="res-sc"><div class="res-scin"><b>34</b></div></td></tr>
+<tr class="res-r" data-name="sai roopali s" data-reg="sro0822236" data-m="32" data-i="25"><td class="res-n">26</td><td class="res-reg">SRO0822236</td><th scope="row" class="res-nm">SAI ROOPALI S<span class="res-reg-s">SRO0822236</span></th><td class="res-sc"><div class="res-scin"><b>32</b></div></td></tr>
+<tr class="res-r" data-name="shamini d" data-reg="sro0822780" data-m="38" data-i="26"><td class="res-n">27</td><td class="res-reg">SRO0822780</td><th scope="row" class="res-nm">SHAMINI D<span class="res-reg-s">SRO0822780</span></th><td class="res-sc"><div class="res-scin"><b>38</b></div></td></tr>
+<tr class="res-r" data-name="sunil kumar b s" data-reg="sro0823938" data-m="32" data-i="27"><td class="res-n">28</td><td class="res-reg">SRO0823938</td><th scope="row" class="res-nm">SUNIL KUMAR B S<span class="res-reg-s">SRO0823938</span></th><td class="res-sc"><div class="res-scin"><b>32</b></div></td></tr>
+<tr class="res-r" data-name="sushmitha r" data-reg="sro0823534" data-m="34" data-i="28"><td class="res-n">29</td><td class="res-reg">SRO0823534</td><th scope="row" class="res-nm">SUSHMITHA R<span class="res-reg-s">SRO0823534</span></th><td class="res-sc"><div class="res-scin"><b>34</b></div></td></tr>
+<tr class="res-r" data-name="vaishnavi m" data-reg="sro0824971" data-m="33" data-i="29"><td class="res-n">30</td><td class="res-reg">SRO0824971</td><th scope="row" class="res-nm">VAISHNAVI M<span class="res-reg-s">SRO0824971</span></th><td class="res-sc"><div class="res-scin"><b>33</b></div></td></tr>
+<tr class="res-r" data-name="varun kumar s" data-reg="sro0819865" data-m="23" data-i="30"><td class="res-n">31</td><td class="res-reg">SRO0819865</td><th scope="row" class="res-nm">VARUN KUMAR S<span class="res-reg-s">SRO0819865</span></th><td class="res-sc"><div class="res-scin"><b>23</b></div></td></tr>
+<tr class="res-r" data-name="vishal h v" data-reg="sro0822303" data-m="22" data-i="31"><td class="res-n">32</td><td class="res-reg">SRO0822303</td><th scope="row" class="res-nm">VISHAL H V<span class="res-reg-s">SRO0822303</span></th><td class="res-sc"><div class="res-scin"><b>22</b></div></td></tr>
+<tr class="res-r" data-name="yogish k" data-reg="sro0316394" data-m="35" data-i="32"><td class="res-n">33</td><td class="res-reg">SRO0316394</td><th scope="row" class="res-nm">YOGISH K<span class="res-reg-s">SRO0316394</span></th><td class="res-sc"><div class="res-scin"><b>35</b></div></td></tr>
+</tbody></table></div>
+  <div class="res-wrap"><table class="res-t" data-list>
+<caption>Re-Module 2, list 2</caption>
+<thead><tr><th class="res-n" scope="col">#</th><th class="res-reg" scope="col">Registration No.</th><th scope="col">Student name</th><th scope="col" class="res-sc">Module 2 marks</th></tr></thead>
+<tbody>
+<tr class="res-r" data-name="pavitra k . t." data-reg="sro0818822" data-m="30" data-i="33"><td class="res-n">34</td><td class="res-reg">SRO0818822</td><th scope="row" class="res-nm">PAVITRA K . T.<span class="res-reg-s">SRO0818822</span></th><td class="res-sc"><div class="res-scin"><b>30</b></div></td></tr>
+<tr class="res-r" data-name="babu. k." data-reg="sro0823911" data-m="39" data-i="34"><td class="res-n">35</td><td class="res-reg">SRO0823911</td><th scope="row" class="res-nm">BABU. K.<span class="res-reg-s">SRO0823911</span></th><td class="res-sc"><div class="res-scin"><b>39</b></div></td></tr>
+<tr class="res-r" data-name="yogesh. s." data-reg="sro0823543" data-m="31" data-i="35"><td class="res-n">36</td><td class="res-reg">SRO0823543</td><th scope="row" class="res-nm">YOGESH. S.<span class="res-reg-s">SRO0823543</span></th><td class="res-sc"><div class="res-scin"><b>31</b></div></td></tr>
+<tr class="res-r" data-name="megha. s. j" data-reg="sro0811498" data-m="32" data-i="36"><td class="res-n">37</td><td class="res-reg">SRO0811498</td><th scope="row" class="res-nm">MEGHA. S. J<span class="res-reg-s">SRO0811498</span></th><td class="res-sc"><div class="res-scin"><b>32</b></div></td></tr>
+<tr class="res-r" data-name="ruthushree .c.l" data-reg="sro0824546" data-m="31" data-i="37"><td class="res-n">38</td><td class="res-reg">SRO0824546</td><th scope="row" class="res-nm">RUTHUSHREE .C.L<span class="res-reg-s">SRO0824546</span></th><td class="res-sc"><div class="res-scin"><b>31</b></div></td></tr>
+<tr class="res-r" data-name="bharath yadav .s" data-reg="sro0822311" data-m="29" data-i="38"><td class="res-n">39</td><td class="res-reg">SRO0822311</td><th scope="row" class="res-nm">BHARATH YADAV .S<span class="res-reg-s">SRO0822311</span></th><td class="res-sc"><div class="res-scin"><b>29</b></div></td></tr>
+<tr class="res-r" data-name="ramesh .r." data-reg="sro0821549" data-m="25" data-i="39"><td class="res-n">40</td><td class="res-reg">SRO0821549</td><th scope="row" class="res-nm">RAMESH .R.<span class="res-reg-s">SRO0821549</span></th><td class="res-sc"><div class="res-scin"><b>25</b></div></td></tr>
+<tr class="res-r" data-name="raveesha. k.s." data-reg="sro0819662" data-m="27" data-i="40"><td class="res-n">41</td><td class="res-reg">SRO0819662</td><th scope="row" class="res-nm">RAVEESHA. K.S.<span class="res-reg-s">SRO0819662</span></th><td class="res-sc"><div class="res-scin"><b>27</b></div></td></tr>
+<tr class="res-r" data-name="eyashwanth. m.k" data-reg="sro0821568" data-m="35" data-i="41"><td class="res-n">42</td><td class="res-reg">SRO0821568</td><th scope="row" class="res-nm">EYASHWANTH. M.K<span class="res-reg-s">SRO0821568</span></th><td class="res-sc"><div class="res-scin"><b>35</b></div></td></tr>
+<tr class="res-r" data-name="r. geetha" data-reg="sro0805882" data-m="33" data-i="42"><td class="res-n">43</td><td class="res-reg">SRO0805882</td><th scope="row" class="res-nm">R. GEETHA<span class="res-reg-s">SRO0805882</span></th><td class="res-sc"><div class="res-scin"><b>33</b></div></td></tr>
+<tr class="res-r" data-name="yashwanth narasimha murthy" data-reg="sro0802593" data-m="25" data-i="43"><td class="res-n">44</td><td class="res-reg">SRO0802593</td><th scope="row" class="res-nm">YASHWANTH NARASIMHA MURTHY<span class="res-reg-s">SRO0802593</span></th><td class="res-sc"><div class="res-scin"><b>25</b></div></td></tr>
+<tr class="res-r res-top" data-name="vijayeendra desai .h.s" data-reg="sro0732520" data-m="40" data-i="44"><td class="res-n">45</td><td class="res-reg">SRO0732520</td><th scope="row" class="res-nm">VIJAYEENDRA DESAI .H.S<span class="res-reg-s">SRO0732520</span></th><td class="res-sc"><div class="res-scin"><b>40</b></div></td></tr>
+</tbody></table></div>
+  <p class="res-empty" id="resEmpty" hidden>No student found. Check the spelling or try your registration number.</p>
+
+</div></section>
+  </main>
+
+  <script src="assests/js/layout.js" data-part="footer"></script>
+
+  <script>
+    (function () {
+      var items = [].slice.call(document.querySelectorAll(".nav-item:not(.nav-plain)"));
+      function closeAll(except) {
+        items.forEach(function (it) {
+          if (it !== except) {
+            it.classList.remove("open");
+            it.querySelector(".nav-btn").setAttribute(
+              "aria-expanded",
+              "false",
+            );
+          }
+        });
+      }
+      items.forEach(function (it) {
+        var b = it.querySelector(".nav-btn");
+        b.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var open = !it.classList.contains("open");
+          closeAll(it);
+          it.classList.toggle("open", open);
+          b.setAttribute("aria-expanded", open);
+        });
+        it.addEventListener("mouseenter", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            closeAll(it);
+            it.classList.add("open");
+            b.setAttribute("aria-expanded", "true");
+          }
+        });
+        it.addEventListener("mouseleave", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            it.classList.remove("open");
+            b.setAttribute("aria-expanded", "false");
+          }
+        });
+      });
+      document.addEventListener("click", function () {
+        closeAll(null);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeAll(null);
+          closeMenu();
+        }
+      });
+
+      var sBtn = document.getElementById("searchBtn"),
+        sPanel = document.getElementById("searchPanel");
+      if (sBtn) sBtn.addEventListener("click", function () {
+        var o = sPanel.classList.toggle("open");
+        sBtn.setAttribute("aria-expanded", o);
+        if (o) document.getElementById("q").focus();
+      });
+
+      var mm = document.getElementById("mobileMenu");
+      function closeMenu() {
+        mm.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      document
+        .getElementById("menuBtn")
+        .addEventListener("click", function () {
+          mm.classList.add("open");
+          document.body.style.overflow = "hidden";
+          document.getElementById("menuClose").focus();
+        });
+      document
+        .getElementById("menuClose")
+        .addEventListener("click", closeMenu);
+      mm.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") closeMenu();
+      });
+
+      [].forEach.call(document.querySelectorAll(".tabs"), function (list) {
+        var tabs = [].slice.call(list.querySelectorAll(".tab"));
+        function select(t) {
+          tabs.forEach(function (x) {
+            var on = x === t;
+            x.setAttribute("aria-selected", on);
+            x.tabIndex = on ? 0 : -1;
+            document.getElementById(x.getAttribute("aria-controls")).hidden =
+              !on;
+          });
+        }
+        tabs.forEach(function (t, i) {
+          t.addEventListener("click", function () {
+            select(t);
+          });
+          t.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+              var n =
+                tabs[
+                (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) %
+                tabs.length
+                ];
+              select(n);
+              n.focus();
+            }
+          });
+        });
+      });
+      [].forEach.call(document.querySelectorAll("[data-tab]"), function (a) {
+        a.addEventListener("click", function () {
+          document.getElementById(a.getAttribute("data-tab")).click();
+        });
+      });
+
+    })();
+  </script>
+  <script>
+    (function () {
+      document.addEventListener("click", function (e) {
+        var t = e.target.closest && e.target.closest(".sub-tg"); if (!t) return;
+        e.preventDefault(); var li = t.parentNode, o = li.classList.toggle("is-open"); t.setAttribute("aria-expanded", o ? "true" : "false");
+      });
+    })();
+  </script>
+  <script>
+    /* About hero: rotating word, cursor spotlight, parallax/tilt, magnetic buttons */
+    (function () {
+      var hero = document.getElementById("ap-hero"); if (!hero) return;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      var visible = true;
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(hero);
+      }
+
+      /* rotating word */
+      var w = hero.querySelector(".ap-rotor-w");
+      if (w && !reduce) {
+        var words = (w.getAttribute("data-words") || "").split(","), i = 0;
+        if (words.length > 1) {
+          setInterval(function () {
+            if (!visible) return;
+            w.classList.add("out");
+            setTimeout(function () { i = (i + 1) % words.length; w.textContent = words[i]; w.classList.remove("out"); }, 350);
+          }, 2600);
+        }
+      }
+
+      /* CTA buttons: smooth scroll to the section (page-level smooth scroll is off in this file) */
+      var ctas = hero.querySelectorAll('.ap-cta a[href^="#"]');
+      for (var c = 0; c < ctas.length; c++) ctas[c].addEventListener("click", function (e) {
+        var t = document.querySelector(this.getAttribute("href")); if (!t) return;
+        e.preventDefault();
+        t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true });
+      });
+
+      if (reduce || !fine) return;
+
+      /* spotlight + parallax follow the pointer */
+      var raf = 0, mx = 0, my = 0, nx = 0, ny = 0;
+      function apply() {
+        raf = 0;
+        hero.style.setProperty("--mx", mx + "px"); hero.style.setProperty("--my", my + "px");
+        hero.style.setProperty("--nx", nx.toFixed(3)); hero.style.setProperty("--ny", ny.toFixed(3));
+      }
+      hero.addEventListener("pointermove", function (e) {
+        var r = hero.getBoundingClientRect();
+        mx = e.clientX - r.left; my = e.clientY - r.top;
+        nx = (mx / r.width - .5) * 2; ny = (my / r.height - .5) * 2;
+        hero.classList.add("is-live");
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+      hero.addEventListener("pointerleave", function () {
+        hero.classList.remove("is-live"); nx = 0; ny = 0;
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+
+      /* magnetic buttons */
+      var btns = hero.querySelectorAll("[data-magnet]");
+      for (var b = 0; b < btns.length; b++) (function (el) {
+        el.addEventListener("pointermove", function (e) {
+          var r = el.getBoundingClientRect();
+          el.style.transform = "translate(" + ((e.clientX - r.left - r.width / 2) * .22).toFixed(1) + "px," + ((e.clientY - r.top - r.height / 2) * .35).toFixed(1) + "px)";
+        });
+        el.addEventListener("pointerleave", function () { el.style.transform = ""; });
+      })(btns[b]);
+    })();
+  </script>
+
+  <script>
+    /* About v3: scroll reveal + number count-up */
+    (function () {
+      var root = document.documentElement;
+      var els = [].slice.call(document.querySelectorAll(".ap2-rv"));
+      var nums = [].slice.call(document.querySelectorAll("[data-count]"));
+      var live = root.classList.contains("ap2-js");
+
+      function fmt(n, plain) {
+        return plain ? String(n) : n.toLocaleString("en-IN");
+      }
+      function count(el) {
+        if (el.dataset.done) return;
+        el.dataset.done = "1";
+        var end = +el.dataset.count, plain = !!el.dataset.plain, suf = el.dataset.suffix || "";
+        if (!live) { el.textContent = fmt(end, plain) + suf; return; }
+        var dur = end > 100 ? 1600 : 900, t0 = null;
+        function step(t) {
+          if (t0 === null) t0 = t;
+          var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(Math.round(end * e), plain) + (p === 1 ? suf : "");
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      if (!live || !("IntersectionObserver" in window)) {
+        els.forEach(function (e) { e.classList.add("in"); });
+        return;
+      }
+      /* start numbers from 0 so the count-up reads cleanly */
+      nums.forEach(function (n) { n.textContent = "0"; });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          en.target.classList.add("in");
+          var n = en.target.querySelector("[data-count]");
+          if (n) count(n);
+          io.unobserve(en.target);
+        });
+      }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+<script>
+(function(){
+  var q=document.getElementById("resQ"),cnt=document.getElementById("resCount"),empty=document.getElementById("resEmpty");
+  var tables=[].slice.call(document.querySelectorAll("[data-list]"));
+  var rows=[].slice.call(document.querySelectorAll(".res-r")),total=rows.length;
+  var mode="orig";
+  var parent=new Map();rows.forEach(function(r){parent.set(r,r.parentNode)});
+  function order(){
+    tables.forEach(function(t){
+      var tb=t.tBodies[0],rs=[].slice.call(tb.rows);
+      rs.sort(function(a,b){
+        if(mode==="high")return (b.dataset.m-a.dataset.m)||(a.dataset.i-b.dataset.i);
+        if(mode==="name")return a.dataset.name.localeCompare(b.dataset.name);
+        return a.dataset.i-b.dataset.i;
+      });
+      rs.forEach(function(r){tb.appendChild(r)});
+    });
+  }
+  function filter(){
+    var v=(q.value||"").trim().toLowerCase(),shown=0;
+    rows.forEach(function(r){
+      var ok=!v||r.dataset.name.indexOf(v)>-1||r.dataset.reg.indexOf(v)>-1;
+      r.hidden=!ok;if(ok)shown++;
+    });
+    tables.forEach(function(t){
+      var any=[].some.call(t.tBodies[0].rows,function(r){return !r.hidden});
+      t.parentNode.hidden=!any;
+    });
+    empty.hidden=shown>0;
+    cnt.textContent=v?("Showing "+shown+" of "+total+" students"):("Showing all "+total+" students");
+  }
+  q.addEventListener("input",filter);
+  [].forEach.call(document.querySelectorAll(".res-sb"),function(b){
+    b.addEventListener("click",function(){
+      mode=b.dataset.sort;
+      [].forEach.call(document.querySelectorAll(".res-sb"),function(x){var on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});
+      order();
+    });
+  });
+})();
+</script>
+</body>
+
+</html>

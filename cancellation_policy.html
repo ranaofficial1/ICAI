@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cancellation Policy | ICAI Bengaluru Branch (SIRC)</title>
+  <meta name="description"
+    content="Finance for Non-Finance Executives (FNFE), a Management Development Programme of the ICAI Bengaluru Branch (SIRC)." />
+  <link rel="stylesheet" href="assests/css/theme.css" />
+  <link rel="stylesheet" href="assests/css/fonts.css" />
+  <link rel="stylesheet" href="assests/css/base.css" />
+  <script src="assests/js/site-config.js"></script>
+
+  <link rel="stylesheet" href="assests/css/about-v3.css" />
+<link rel="stylesheet" href="assests/css/policy.css" /><link rel="stylesheet" href="assests/css/header.css" />
+  </head>
+
+<body>
+  <script src="assests/js/layout.js" data-part="header"></script>
+
+  <main id="main">
+<section class="ap-hero" id="ap-hero" aria-labelledby="ap-h">
+      <div class="ap-bg" aria-hidden="true"><span class="ap-blob b1"></span><span class="ap-blob b2"></span><span class="ap-blob b3"></span><span class="ap-grid-bg"></span><span class="ap-spot"></span></div>
+      <div class="wrap ap-hero-grid">
+        <div class="ap-hero-copy">
+          <ol class="ap-crumb ap-rv" style="--d:.05s" aria-label="Breadcrumb"><li><a href="/index.html">Home</a></li><li aria-current="page">Cancellation Policy</li></ol>
+          <span class="ap-chip ap-rv" style="--d:.15s"><i class="ap-dot" aria-hidden="true"></i>Application registration</span>
+          <h1 id="ap-h"><span class="ap-line"><span style="--d:.25s">Cancellation</span></span> <span class="ap-line"><span class="ap-grad" style="--d:.4s">Policy</span></span></h1>
+          <p class="ap-lede ap-rv" style="--d:.55s">Please read this policy before you register</p>
+          <div class="ap-cta ap-rv" style="--d:.7s">
+            <a class="ap-btn ap-btn-p" href="#pp-policy" data-magnet>Read the policy <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg></a>
+          </div>
+        </div>
+      </div>
+      <svg class="ap-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V34C220 6 460 0 720 20s500 38 720 4V70Z" fill="#ECEEF8" /></svg>
+    </section>
+    
+<section class="mdl ep" id="mdl" aria-label="Cancellation Policy"><div class="wrap">
+  <article class="mdl-letter" id="pp-policy">
+    <span class="mdl-eye">Before you register</span>
+    <h2>Cancellation policy</h2>
+    <div class="mdl-body">
+      <p>Candidates need to ensure that the information submitted by them is correct and true in all respects.</p>
+      <p>In case any information is found to be incorrect or false at a later date, ICAI Bengaluru Branch (SIRC) shall have the right to cancel the application registration.</p>
+      <p>In the event of the cancellation of the application registration due to furnishing of incorrect/false information, the fee paid by the candidate will not be refunded except as decided by the management of ICAI Bengaluru Branch (SIRC).</p>
+
+      <p class="ep-rel">Also read our <a href="https://bangaloreicai.org/home/epayments">E-Payments Terms &amp; Conditions</a>, <a href="https://bangaloreicai.org/home/privacy_policy">Privacy Policy</a> and <a href="https://bangaloreicai.org/home/refund_policy">Refund Policy</a>.</p>
+    </div>
+  </article>
+</div></section>
+
+  </main>
+
+  <script src="assests/js/layout.js" data-part="footer"></script>
+
+  <script>
+    (function () {
+      var items = [].slice.call(document.querySelectorAll(".nav-item:not(.nav-plain)"));
+      function closeAll(except) {
+        items.forEach(function (it) {
+          if (it !== except) {
+            it.classList.remove("open");
+            it.querySelector(".nav-btn").setAttribute(
+              "aria-expanded",
+              "false",
+            );
+          }
+        });
+      }
+      items.forEach(function (it) {
+        var b = it.querySelector(".nav-btn");
+        b.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var open = !it.classList.contains("open");
+          closeAll(it);
+          it.classList.toggle("open", open);
+          b.setAttribute("aria-expanded", open);
+        });
+        it.addEventListener("mouseenter", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            closeAll(it);
+            it.classList.add("open");
+            b.setAttribute("aria-expanded", "true");
+          }
+        });
+        it.addEventListener("mouseleave", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            it.classList.remove("open");
+            b.setAttribute("aria-expanded", "false");
+          }
+        });
+      });
+      document.addEventListener("click", function () {
+        closeAll(null);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeAll(null);
+          closeMenu();
+        }
+      });
+
+      var sBtn = document.getElementById("searchBtn"),
+        sPanel = document.getElementById("searchPanel");
+      if (sBtn) sBtn.addEventListener("click", function () {
+        var o = sPanel.classList.toggle("open");
+        sBtn.setAttribute("aria-expanded", o);
+        if (o) document.getElementById("q").focus();
+      });
+
+      var mm = document.getElementById("mobileMenu");
+      function closeMenu() {
+        mm.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      document
+        .getElementById("menuBtn")
+        .addEventListener("click", function () {
+          mm.classList.add("open");
+          document.body.style.overflow = "hidden";
+          document.getElementById("menuClose").focus();
+        });
+      document
+        .getElementById("menuClose")
+        .addEventListener("click", closeMenu);
+      mm.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") closeMenu();
+      });
+
+      [].forEach.call(document.querySelectorAll(".tabs"), function (list) {
+        var tabs = [].slice.call(list.querySelectorAll(".tab"));
+        function select(t) {
+          tabs.forEach(function (x) {
+            var on = x === t;
+            x.setAttribute("aria-selected", on);
+            x.tabIndex = on ? 0 : -1;
+            document.getElementById(x.getAttribute("aria-controls")).hidden =
+              !on;
+          });
+        }
+        tabs.forEach(function (t, i) {
+          t.addEventListener("click", function () {
+            select(t);
+          });
+          t.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+              var n =
+                tabs[
+                (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) %
+                tabs.length
+                ];
+              select(n);
+              n.focus();
+            }
+          });
+        });
+      });
+      [].forEach.call(document.querySelectorAll("[data-tab]"), function (a) {
+        a.addEventListener("click", function () {
+          document.getElementById(a.getAttribute("data-tab")).click();
+        });
+      });
+
+    })();
+  </script>
+  <script>
+    (function () {
+      document.addEventListener("click", function (e) {
+        var t = e.target.closest && e.target.closest(".sub-tg"); if (!t) return;
+        e.preventDefault(); var li = t.parentNode, o = li.classList.toggle("is-open"); t.setAttribute("aria-expanded", o ? "true" : "false");
+      });
+    })();
+  </script>
+  <script>
+    /* About hero: rotating word, cursor spotlight, parallax/tilt, magnetic buttons */
+    (function () {
+      var hero = document.getElementById("ap-hero"); if (!hero) return;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      var visible = true;
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(hero);
+      }
+
+      /* rotating word */
+      var w = hero.querySelector(".ap-rotor-w");
+      if (w && !reduce) {
+        var words = (w.getAttribute("data-words") || "").split(","), i = 0;
+        if (words.length > 1) {
+          setInterval(function () {
+            if (!visible) return;
+            w.classList.add("out");
+            setTimeout(function () { i = (i + 1) % words.length; w.textContent = words[i]; w.classList.remove("out"); }, 350);
+          }, 2600);
+        }
+      }
+
+      /* CTA buttons: smooth scroll to the section (page-level smooth scroll is off in this file) */
+      var ctas = hero.querySelectorAll('.ap-cta a[href^="#"]');
+      for (var c = 0; c < ctas.length; c++) ctas[c].addEventListener("click", function (e) {
+        var t = document.querySelector(this.getAttribute("href")); if (!t) return;
+        e.preventDefault();
+        t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true });
+      });
+
+      if (reduce || !fine) return;
+
+      /* spotlight + parallax follow the pointer */
+      var raf = 0, mx = 0, my = 0, nx = 0, ny = 0;
+      function apply() {
+        raf = 0;
+        hero.style.setProperty("--mx", mx + "px"); hero.style.setProperty("--my", my + "px");
+        hero.style.setProperty("--nx", nx.toFixed(3)); hero.style.setProperty("--ny", ny.toFixed(3));
+      }
+      hero.addEventListener("pointermove", function (e) {
+        var r = hero.getBoundingClientRect();
+        mx = e.clientX - r.left; my = e.clientY - r.top;
+        nx = (mx / r.width - .5) * 2; ny = (my / r.height - .5) * 2;
+        hero.classList.add("is-live");
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+      hero.addEventListener("pointerleave", function () {
+        hero.classList.remove("is-live"); nx = 0; ny = 0;
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+
+      /* magnetic buttons */
+      var btns = hero.querySelectorAll("[data-magnet]");
+      for (var b = 0; b < btns.length; b++) (function (el) {
+        el.addEventListener("pointermove", function (e) {
+          var r = el.getBoundingClientRect();
+          el.style.transform = "translate(" + ((e.clientX - r.left - r.width / 2) * .22).toFixed(1) + "px," + ((e.clientY - r.top - r.height / 2) * .35).toFixed(1) + "px)";
+        });
+        el.addEventListener("pointerleave", function () { el.style.transform = ""; });
+      })(btns[b]);
+    })();
+  </script>
+
+  <script>
+    /* About v3: scroll reveal + number count-up */
+    (function () {
+      var root = document.documentElement;
+      var els = [].slice.call(document.querySelectorAll(".ap2-rv"));
+      var nums = [].slice.call(document.querySelectorAll("[data-count]"));
+      var live = root.classList.contains("ap2-js");
+
+      function fmt(n, plain) {
+        return plain ? String(n) : n.toLocaleString("en-IN");
+      }
+      function count(el) {
+        if (el.dataset.done) return;
+        el.dataset.done = "1";
+        var end = +el.dataset.count, plain = !!el.dataset.plain, suf = el.dataset.suffix || "";
+        if (!live) { el.textContent = fmt(end, plain) + suf; return; }
+        var dur = end > 100 ? 1600 : 900, t0 = null;
+        function step(t) {
+          if (t0 === null) t0 = t;
+          var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(Math.round(end * e), plain) + (p === 1 ? suf : "");
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      if (!live || !("IntersectionObserver" in window)) {
+        els.forEach(function (e) { e.classList.add("in"); });
+        return;
+      }
+      /* start numbers from 0 so the count-up reads cleanly */
+      nums.forEach(function (n) { n.textContent = "0"; });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          en.target.classList.add("in");
+          var n = en.target.querySelector("[data-count]");
+          if (n) count(n);
+          io.unobserve(en.target);
+        });
+      }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+/* =====================================================================
+   THEME  /  रंग और फ़ॉन्ट  ,   वेबसाइट के सारे रंग यहीं से आते हैं
+   ---------------------------------------------------------------------
+   यहाँ किसी रंग का हेक्स कोड (#xxxxxx) बदलेंगे तो वो रंग पूरी वेबसाइट
+   के सभी पेजों में एक साथ बदल जाएगा।
+   ===================================================================== */
+:root {
+      --blue: #2C3A92;
+      --blue-2: #3446AE;
+      --night: #171D52;
+      --ink: #171C3B;
+      --muted: #56627a;
+      --soft: #5f6b84;
+      --line: #DEE2EE;
+      --line-2: #ECEEF8;
+      --sky: #ECEEF8;
+      --sky-2: #DEE2EE;
+      --paper: #F7F8FC;
+      --saffron: #B3630D;
+      --saffron-ink: #A65A0A;
+      --saffron-soft: #fdf1e4;
+      --green: #1e8a4c;
+      --green-soft: #e4f4ea;
+      --metro: #7a4bb0;
+      --metro-soft: #f1eaf9;
+      --display: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --wrap: 1200px;
+      --r: 14px;
+    }

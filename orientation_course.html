@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orientation Course | ICAI Bengaluru Branch (SIRC)</title>
+  <meta name="description"
+    content="ICITSS Orientation Course at the ICAI Bengaluru Branch (SIRC): objectives, eligibility, duration, batch size, fees, fee exemption and how to register." />
+  <link rel="stylesheet" href="assests/css/theme.css" />
+  <link rel="stylesheet" href="assests/css/fonts.css" />
+  <link rel="stylesheet" href="assests/css/base.css" />
+  <script src="assests/js/site-config.js"></script>
+
+  <link rel="stylesheet" href="assests/css/about-v3.css" />
+<link rel="stylesheet" href="assests/css/epay.css" />
+<link rel="stylesheet" href="assests/css/itt.css" />
+<link rel="stylesheet" href="assests/css/certificate.css" />
+<style>
+  /* Orientation course: facts strip + editorial rows (different from the letter layout) */
+  .oc-hero .ap-line{display:block;width:fit-content}
+  .oc-hero .ap-chip{background:var(--green-soft);color:#0f5c31;border-color:#bfe3cd}
+  .oc-hero .ap-dot{background:var(--green)}
+  .oc-facts{background:#ECEEF8;padding:6px 0 60px}
+  .oc-facts-g{display:grid;grid-template-columns:repeat(4,1fr);margin:0}
+  .oc-fact{padding:4px 28px;border-left:1.5px solid var(--sky-2)}
+  .oc-fact:first-child{border-left:0;padding-left:0}
+  .oc-fact dt{order:2;margin-top:10px;color:var(--muted);font-size:.95rem;font-weight:600}
+  .oc-fact{display:flex;flex-direction:column}
+  .oc-fact dd{margin:0;order:1}
+  .oc-fact b{font:700 clamp(2.1rem,4.2vw,3.3rem)/1 var(--display);color:var(--blue);letter-spacing:-.02em;white-space:nowrap}
+  .oc-fact small{font:600 .38em var(--body);color:var(--muted);margin-left:8px;letter-spacing:0}
+  .oc{padding:64px 0 40px}
+  .oc-row{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;padding:38px 0;border-top:1.5px solid var(--line)}
+  .oc-row:first-child{border-top:0;padding-top:0}
+  .oc-row>h2{font-size:1.4rem;align-self:start;position:sticky;top:124px}
+  .oc-body p{max-width:70ch}
+  .oc-body p+p,.oc-body p+ul,.oc-body p+ol,.oc-body p+.oc-day{margin-top:14px}
+  .oc-lead{font-weight:600;color:var(--night)}
+  .oc-ticks{list-style:none;margin:0;padding:0;display:grid;gap:14px;max-width:70ch}
+  .oc-ticks li{display:flex;gap:14px;align-items:flex-start}
+  .oc-ticks li::before{content:"";flex:none;width:24px;height:24px;margin-top:2px;border-radius:50%;background:var(--green-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e8a4c' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+  .oc-elig{margin:0;padding-left:1.3em;display:grid;gap:10px;max-width:70ch}
+  .oc-elig li::marker{font-weight:700;color:var(--saffron-ink)}
+  .oc-day{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:620px}
+  .oc-slot{border-top:5px solid var(--blue);padding-top:12px}
+  .oc-slot+.oc-slot{border-top-color:var(--saffron)}
+  .oc-slot b{display:block;font:700 1.2rem/1.25 var(--display);color:var(--night)}
+  .oc-slot span{color:var(--muted);font-size:.95rem}
+  .oc-dl{margin:0}
+  .oc-dl>div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .oc-dl>div:first-child{padding-top:0}
+  .oc-dl>div:last-child{border-bottom:0;padding-bottom:0}
+  .oc-dl dt{font-weight:700;color:var(--night)}
+  .oc-dl dd{margin:0;max-width:62ch}
+  .oc-more{margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:70ch}
+  .oc-more summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;font-weight:700;color:var(--blue)}
+  .oc-more summary::-webkit-details-marker{display:none}
+  .oc-more summary::after{content:"";width:10px;height:10px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+  .oc-more[open] summary::after{transform:rotate(-135deg) translate(-3px,0)}
+  .oc-dis{margin:0;padding:0 0 16px;list-style:none;display:grid;gap:12px;font-size:.98rem;color:var(--muted)}
+  .oc-dis b{color:var(--night)}
+  .oc-after{margin-top:16px}
+  .oc-addr{margin-top:28px;font-style:normal;padding-left:18px;border-left:4px solid var(--saffron);max-width:46ch}
+  .oc-addr b{display:block;color:var(--night)}
+  .oc-addr span{display:block;margin-top:6px;font-weight:600;color:var(--night)}
+  @media (max-width:820px){
+    .oc-facts-g{grid-template-columns:1fr 1fr;row-gap:28px}
+    .oc-fact:nth-child(odd){border-left:0;padding-left:0}
+    .oc-row{grid-template-columns:1fr;gap:14px;padding:30px 0}
+    .oc-row>h2{position:static}
+    .oc-dl>div{grid-template-columns:1fr;gap:4px}
+    .oc-day{grid-template-columns:1fr}
+  }
+</style>
+
+<link rel="stylesheet" href="assests/css/header.css" />
+  </head>
+
+<body>
+  <script src="assests/js/layout.js" data-part="header"></script>
+
+  <main id="main">
+<section class="ap-hero oc-hero" id="ap-hero" aria-labelledby="ap-h">
+      <div class="ap-bg" aria-hidden="true"><span class="ap-blob b1"></span><span class="ap-blob b2"></span><span class="ap-blob b3"></span><span class="ap-grid-bg"></span><span class="ap-spot"></span></div>
+      <div class="wrap ap-hero-grid">
+        <div class="ap-hero-copy">
+          <ol class="ap-crumb ap-rv" style="--d:.05s" aria-label="Breadcrumb"><li><a href="/index.html">Home</a></li><li aria-current="page">Orientation Course</li></ol>
+          <span class="ap-chip ap-rv" style="--d:.15s"><i class="ap-dot" aria-hidden="true"></i>ICITSS &middot; IPCC orientation coaching</span>
+          <h1 id="ap-h"><span class="ap-line"><span style="--d:.25s">ICITSS Orientation</span></span> <span class="ap-line"><span class="ap-grad" style="--d:.4s">Course</span></span></h1>
+          <p class="ap-lede ap-rv" style="--d:.55s">A 15-day full-time course to groom you as a CA professional</p>
+          <div class="ap-cta ap-rv" style="--d:.7s">
+            <a class="ap-btn ap-btn-p" href="https://www.icaionlineregistration.org/Admin_Module/Login.aspx" target="_blank" rel="noopener" data-magnet>Register on the portal <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <a class="ap-btn ap-btn-g" href="#oc-top" data-magnet>Course details <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6" /></svg></a>
+          </div>
+        </div>
+      </div>
+      <svg class="ap-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70V34C220 6 460 0 720 20s500 38 720 4V70Z" fill="#ECEEF8" /></svg>
+    </section>
+
+<section class="oc-facts" aria-label="Course at a glance"><div class="wrap">
+  <dl class="oc-facts-g">
+    <div class="oc-fact"><dt>Duration</dt><dd><b>15<small>days</small></b></dd></div>
+    <div class="oc-fact"><dt>Total hours</dt><dd><b>90<small>hours</small></b></dd></div>
+    <div class="oc-fact"><dt>Batch size</dt><dd><b>50<small>students</small></b></dd></div>
+    <div class="oc-fact"><dt>Fees</dt><dd><b>Rs. 7,000<small>per student</small></b></dd></div>
+  </dl>
+</div></section>
+
+<section class="oc" id="oc-top" aria-label="Orientation course details"><div class="wrap">
+
+  <div class="oc-row">
+    <h2>Objectives</h2>
+    <div class="oc-body">
+      <p class="oc-lead">IPCC Orientation Coaching Objectives:</p>
+      <ul class="oc-ticks">
+        <li>To groom and motivate the entrants to be a good professional</li>
+        <li>To inculcate the attributes and values of the CA professional</li>
+        <li>To develop a sense of commitment towards the nation and profession</li>
+        <li>To develop integrity, transparency, independence and excellence in the profession</li>
+        <li>To foster corruption-free environment for self, professional and nation&rsquo;s growth</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="oc-row">
+    <h2>Eligibility</h2>
+    <div class="oc-body">
+      <p>The requirement of compulsory attendance in this course will apply to the candidates registered for:</p>
+      <ol class="oc-elig">
+        <li>Accounting Technician Course, to become eligible to appear in the Accounting Technician Examination (ATE), and</li>
+        <li>Integrated Professional Competence Course (IPCC), before registering for articled training.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="oc-row">
+    <h2>Duration &amp; timings</h2>
+    <div class="oc-body">
+      <p>The duration of the course is 15 days full time. Classes may be held 6 hours each day for 6 days a week (15 &times; 6 = 90 hours). The suggested timings are:</p>
+      <div class="oc-day" role="list">
+        <div class="oc-slot" role="listitem"><b>10.00 A.M. to 01.15 P.M.</b><span>with a break</span></div>
+        <div class="oc-slot" role="listitem"><b>02.00 P.M. to 05.15 P.M.</b><span>with a break</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="oc-row">
+    <h2>The course</h2>
+    <div class="oc-body">
+      <dl class="oc-dl">
+        <div><dt>Teaching methodology</dt><dd>Multiple methods including lectures, case studies, presentations, group discussions etc. could be used. The Board of Studies has finalized a &ldquo;Detailed Lesson Plan&rdquo; to facilitate systematic course delivery for total 35 hours. The course is to be organized in adherence to the Lesson Plan.</dd></div>
+        <div><dt>Batch size</dt><dd>To enable effective and uniform delivery of the course, the batch size should be restricted to 50 students. However, in exigencies and special cases the size of the batch of 50 students may be increased to 60 students with the specific approval of the Director, BOS.</dd></div>
+        <div><dt>Fees</dt><dd>The fees shall be Rs.7000.00 (Seven thousand) per student on non-residential basis inclusive of course and study material.</dd></div>
+        <div><dt>Faculty</dt><dd>Faculty will be drawn from experienced and well known members of the profession, management consultants, trainers, members of the academic community from Universities, Management Institutions etc.</dd></div>
+        <div><dt>Course structure</dt><dd>The course will be organized at the Regional level / Branch level and CPE Chapter (having IT Centre) level.</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="oc-row">
+    <h2>Fee exemption</h2>
+    <div class="oc-body">
+      <p>Differently abled students, suffering 50% or above permanent disability, are exempted from payment of fee and from compulsorily attending the Orientation Programme.</p>
+      <details class="oc-more">
+        <summary>What is regarded as a disability</summary>
+        <ul class="oc-dis">
+          <li><b>Blindness</b> refers to a condition where a person suffers from any of the following conditions, namely: total absence of sight; visual acuity not exceeding 6/60 or 20/200 (snellen) in the better eye with correcting lenses; or limitation of the field of vision subtending an angle of 20 degree or worse.</li>
+          <li><b>Low vision</b> means a person with impairment of visual functioning even after treatment or standard refractive correction but who uses or is potentially capable of using vision for the planning or execution of a task with appropriate assistive device.</li>
+          <li><b>Leprosy cured</b> means any person who has been cured of leprosy but is suffering from loss of sensation in hands or feet as well as loss of sensation and paresis in the eye and eye-lid but with no manifest deformity; manifest deformity and paresis but having sufficient mobility in their hands and feet to enable them to engage in normal economic activity; extreme physical deformity as well as advanced age which prevents him from undertaking any gainful occupation, and the expression &ldquo;leprosy cured&rdquo; shall be constructed accordingly.</li>
+          <li><b>Hearing impairment</b> means loss of sixty decibels or more in the better ear in the conversational range of frequencies.</li>
+          <li><b>Locomotors disability</b> means disability of the bones, joints or muscles leading to substantial restriction of the movement of the limbs or any form of cerebral palsy.</li>
+          <li><b>Permanent and total loss of voice.</b></li>
+        </ul>
+      </details>
+      <p class="oc-after">A differently abled student has to submit a certificate of suffering from the specific disability from a physician / surgeon / oculist, as the case may be, working in a Government hospital.</p>
+    </div>
+  </div>
+
+  <div class="oc-row oc-reg">
+    <h2>Register</h2>
+    <div class="oc-body">
+      <p class="oc-lead">Registration through the Cloud Campus portal only.</p>
+      <div class="mdl-acts">
+        <a class="mdl-b mdl-b2" href="https://www.icaionlineregistration.org/Admin_Module/Login.aspx" target="_blank" rel="noopener">Register on the Cloud Campus portal</a>
+        <a class="mdl-b mdl-b1" href="http://bangaloreicai.org/downloads/ipcc.pdf" target="_blank" rel="noopener">Download course details (PDF)</a>
+      </div>
+      <address class="oc-addr">
+        <b>ICAI Bhawan</b>
+        #16/O, Millers Tank Bed Area, Vasanth Nagar, Bangalore - 560052
+        <span>Contact No.: 30563500 / 555</span>
+      </address>
+    </div>
+  </div>
+
+</div></section>
+  </main>
+
+  <script src="assests/js/layout.js" data-part="footer"></script>
+
+  <script>
+    (function () {
+      var items = [].slice.call(document.querySelectorAll(".nav-item:not(.nav-plain)"));
+      function closeAll(except) {
+        items.forEach(function (it) {
+          if (it !== except) {
+            it.classList.remove("open");
+            it.querySelector(".nav-btn").setAttribute(
+              "aria-expanded",
+              "false",
+            );
+          }
+        });
+      }
+      items.forEach(function (it) {
+        var b = it.querySelector(".nav-btn");
+        b.addEventListener("click", function (e) {
+          e.stopPropagation();
+          var open = !it.classList.contains("open");
+          closeAll(it);
+          it.classList.toggle("open", open);
+          b.setAttribute("aria-expanded", open);
+        });
+        it.addEventListener("mouseenter", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            closeAll(it);
+            it.classList.add("open");
+            b.setAttribute("aria-expanded", "true");
+          }
+        });
+        it.addEventListener("mouseleave", function () {
+          if (window.matchMedia("(hover:hover)").matches) {
+            it.classList.remove("open");
+            b.setAttribute("aria-expanded", "false");
+          }
+        });
+      });
+      document.addEventListener("click", function () {
+        closeAll(null);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeAll(null);
+          closeMenu();
+        }
+      });
+
+      var sBtn = document.getElementById("searchBtn"),
+        sPanel = document.getElementById("searchPanel");
+      if (sBtn) sBtn.addEventListener("click", function () {
+        var o = sPanel.classList.toggle("open");
+        sBtn.setAttribute("aria-expanded", o);
+        if (o) document.getElementById("q").focus();
+      });
+
+      var mm = document.getElementById("mobileMenu");
+      function closeMenu() {
+        mm.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      document
+        .getElementById("menuBtn")
+        .addEventListener("click", function () {
+          mm.classList.add("open");
+          document.body.style.overflow = "hidden";
+          document.getElementById("menuClose").focus();
+        });
+      document
+        .getElementById("menuClose")
+        .addEventListener("click", closeMenu);
+      mm.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") closeMenu();
+      });
+
+      [].forEach.call(document.querySelectorAll(".tabs"), function (list) {
+        var tabs = [].slice.call(list.querySelectorAll(".tab"));
+        function select(t) {
+          tabs.forEach(function (x) {
+            var on = x === t;
+            x.setAttribute("aria-selected", on);
+            x.tabIndex = on ? 0 : -1;
+            document.getElementById(x.getAttribute("aria-controls")).hidden =
+              !on;
+          });
+        }
+        tabs.forEach(function (t, i) {
+          t.addEventListener("click", function () {
+            select(t);
+          });
+          t.addEventListener("keydown", function (e) {
+            if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+              var n =
+                tabs[
+                (i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) %
+                tabs.length
+                ];
+              select(n);
+              n.focus();
+            }
+          });
+        });
+      });
+      [].forEach.call(document.querySelectorAll("[data-tab]"), function (a) {
+        a.addEventListener("click", function () {
+          document.getElementById(a.getAttribute("data-tab")).click();
+        });
+      });
+
+    })();
+  </script>
+  <script>
+    (function () {
+      document.addEventListener("click", function (e) {
+        var t = e.target.closest && e.target.closest(".sub-tg"); if (!t) return;
+        e.preventDefault(); var li = t.parentNode, o = li.classList.toggle("is-open"); t.setAttribute("aria-expanded", o ? "true" : "false");
+      });
+    })();
+  </script>
+  <script>
+    /* About hero: rotating word, cursor spotlight, parallax/tilt, magnetic buttons */
+    (function () {
+      var hero = document.getElementById("ap-hero"); if (!hero) return;
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var fine = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+      var visible = true;
+      if ("IntersectionObserver" in window) {
+        new IntersectionObserver(function (en) { visible = en[0].isIntersecting; }).observe(hero);
+      }
+
+      /* rotating word */
+      var w = hero.querySelector(".ap-rotor-w");
+      if (w && !reduce) {
+        var words = (w.getAttribute("data-words") || "").split(","), i = 0;
+        if (words.length > 1) {
+          setInterval(function () {
+            if (!visible) return;
+            w.classList.add("out");
+            setTimeout(function () { i = (i + 1) % words.length; w.textContent = words[i]; w.classList.remove("out"); }, 350);
+          }, 2600);
+        }
+      }
+
+      /* CTA buttons: smooth scroll to the section (page-level smooth scroll is off in this file) */
+      var ctas = hero.querySelectorAll('.ap-cta a[href^="#"]');
+      for (var c = 0; c < ctas.length; c++) ctas[c].addEventListener("click", function (e) {
+        var t = document.querySelector(this.getAttribute("href")); if (!t) return;
+        e.preventDefault();
+        t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+        t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true });
+      });
+
+      if (reduce || !fine) return;
+
+      /* spotlight + parallax follow the pointer */
+      var raf = 0, mx = 0, my = 0, nx = 0, ny = 0;
+      function apply() {
+        raf = 0;
+        hero.style.setProperty("--mx", mx + "px"); hero.style.setProperty("--my", my + "px");
+        hero.style.setProperty("--nx", nx.toFixed(3)); hero.style.setProperty("--ny", ny.toFixed(3));
+      }
+      hero.addEventListener("pointermove", function (e) {
+        var r = hero.getBoundingClientRect();
+        mx = e.clientX - r.left; my = e.clientY - r.top;
+        nx = (mx / r.width - .5) * 2; ny = (my / r.height - .5) * 2;
+        hero.classList.add("is-live");
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+      hero.addEventListener("pointerleave", function () {
+        hero.classList.remove("is-live"); nx = 0; ny = 0;
+        if (!raf) raf = requestAnimationFrame(apply);
+      });
+
+      /* magnetic buttons */
+      var btns = hero.querySelectorAll("[data-magnet]");
+      for (var b = 0; b < btns.length; b++) (function (el) {
+        el.addEventListener("pointermove", function (e) {
+          var r = el.getBoundingClientRect();
+          el.style.transform = "translate(" + ((e.clientX - r.left - r.width / 2) * .22).toFixed(1) + "px," + ((e.clientY - r.top - r.height / 2) * .35).toFixed(1) + "px)";
+        });
+        el.addEventListener("pointerleave", function () { el.style.transform = ""; });
+      })(btns[b]);
+    })();
+  </script>
+
+  <script>
+    /* About v3: scroll reveal + number count-up */
+    (function () {
+      var root = document.documentElement;
+      var els = [].slice.call(document.querySelectorAll(".ap2-rv"));
+      var nums = [].slice.call(document.querySelectorAll("[data-count]"));
+      var live = root.classList.contains("ap2-js");
+
+      function fmt(n, plain) {
+        return plain ? String(n) : n.toLocaleString("en-IN");
+      }
+      function count(el) {
+        if (el.dataset.done) return;
+        el.dataset.done = "1";
+        var end = +el.dataset.count, plain = !!el.dataset.plain, suf = el.dataset.suffix || "";
+        if (!live) { el.textContent = fmt(end, plain) + suf; return; }
+        var dur = end > 100 ? 1600 : 900, t0 = null;
+        function step(t) {
+          if (t0 === null) t0 = t;
+          var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(Math.round(end * e), plain) + (p === 1 ? suf : "");
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+
+      if (!live || !("IntersectionObserver" in window)) {
+        els.forEach(function (e) { e.classList.add("in"); });
+        return;
+      }
+      /* start numbers from 0 so the count-up reads cleanly */
+      nums.forEach(function (n) { n.textContent = "0"; });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          en.target.classList.add("in");
+          var n = en.target.querySelector("[data-count]");
+          if (n) count(n);
+          io.unobserve(en.target);
+        });
+      }, { threshold: 0.18, rootMargin: "0px 0px -6% 0px" });
+      els.forEach(function (e) { io.observe(e); });
+    })();
+  </script>
+</body>
+
+</html>

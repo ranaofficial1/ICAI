@@ -1,0 +1,11 @@
+/* Shared page styles (used by several pages) */
+.ap-hero .ap-hero-grid{grid-template-columns:1fr}
+.ep-list{margin:1.2em 0 0;padding-left:1.4em}
+.ep-list li{margin:0 0 .6em;padding-left:.3em}
+.ep-list li::marker{font-weight:700;color:var(--saffron-ink)}
+.pp-h{margin:1.8em 0 .5em;font:700 clamp(1.15rem,2vw,1.4rem)/1.2 var(--display);letter-spacing:-.02em;color:var(--saffron-ink)}
+.mdl-body p{margin:0 0 1em}
+.ep-rel{margin-top:1.8em}
+.ep-rel a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.ep-help-h{margin:0 0 .4em;font:700 clamp(1.15rem,2vw,1.4rem)/1.2 var(--display);letter-spacing:-.02em;color:var(--saffron-ink)}
+.mdl-sign a{color:var(--blue)}

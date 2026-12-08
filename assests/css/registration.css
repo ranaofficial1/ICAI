@@ -1,0 +1,14 @@
+/* Shared page styles (used by several pages) */
+:root{--red:#c62828;--red-soft:#fdecec}
+.reg .mdl-body h3{margin-top:1.8em}
+.reg-a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.reg-note{display:flex;gap:14px;align-items:flex-start;margin:1.4em 0 .4em;padding:6px 0 6px 18px;border-left:4px solid var(--red);font-family:var(--body)}
+.reg-note-ic{flex:none;color:var(--red);margin-top:2px}
+.reg-note b{display:block;font:800 .78rem var(--body);color:var(--red);margin-bottom:4px}
+.reg-note p{margin:0 0 .3em;font:700 1.02rem/1.5 var(--body);color:var(--red)}
+.reg-docs{list-style:none;counter-reset:d;margin:1em 0 .4em;padding:0}
+.reg-docs li{counter-increment:d;position:relative;padding:12px 0 12px 46px;border-bottom:1px solid rgba(44, 58, 146,.16)}
+.reg-docs li:first-child{border-top:1px solid rgba(44, 58, 146,.22)}
+.reg-docs li::before{content:counter(d);position:absolute;left:0;top:11px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 .95rem var(--display);color:#fff;background:var(--blue)}
+.reg-req{font-style:normal;font-weight:800;color:var(--red);font-size:1.2em;margin-left:2px}
+.reg-legend{font:700 .92rem var(--body);color:var(--red);margin:.6em 0 0}

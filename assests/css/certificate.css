@@ -1,0 +1,13 @@
+/* Shared page styles (used by several pages) */
+.crt .mdl-body h3{margin-top:1.8em}
+.crt-note{display:flex;gap:14px;align-items:flex-start;margin:.6em 0 .4em;padding:6px 0 6px 18px;border-left:4px solid var(--saffron);font-family:var(--body)}
+.crt-note-ic{flex:none;color:var(--saffron-ink);margin-top:2px}
+.crt-note b{display:block;font:800 .78rem var(--body);color:var(--saffron-ink);margin-bottom:4px}
+.crt-note p{margin:0;font:700 1.12rem/1.5 var(--body);color:var(--night)}
+.crt-note a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.crt-steps{list-style:none;margin:1em 0 .4em;padding:0;border-top:1px solid rgba(44, 58, 146,.22)}
+.crt-steps li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:18px;align-items:start;padding:20px 0;border-bottom:1px solid rgba(44, 58, 146,.16)}
+.crt-no{font:800 3.2rem/.9 var(--display);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(179, 99, 13,.9)}
+.crt-steps b{display:block;font:800 1.25rem/1.2 var(--display);letter-spacing:-.02em;color:var(--night);margin:4px 0 6px}
+.crt-steps p{margin:0;font:400 1rem/1.6 var(--body);color:#3a4866}
+@media(max-width:560px){.crt-steps li{grid-template-columns:56px minmax(0,1fr);gap:12px}.crt-no{font-size:2.2rem}}

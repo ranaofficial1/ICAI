@@ -1,0 +1,63 @@
+/* =====================================================================
+   HEADER LOGO AREA
+   ICAI emblem, a thin divider, then two lines of text.
+   Colours come from theme.css. Sizes can be changed here.
+   ===================================================================== */
+.header .brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 0 1 auto;
+  min-width: 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+.header .brand-emblem {
+  display: block;
+  width: 62px;
+  height: auto;
+  max-width: none;
+  flex: none;
+}
+.header .brand-divider {
+  align-self: stretch;
+  width: 1px;
+  margin: 4px 0;
+  background: var(--line);
+  flex: none;
+}
+.header .brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  max-width: 372px;
+}
+.header .brand-name {
+  display: block;
+  font: 800 20px/1.15 var(--display);
+  color: var(--saffron);
+  letter-spacing: 0;
+}
+.header .brand-org {
+  display: block;
+  font: 800 16px/1.2 var(--display);
+  color: var(--blue);
+  letter-spacing: 0;
+}
+.header .header-in { min-height: 84px; padding-top: 8px; padding-bottom: 8px; }
+
+/* Tablet and phone: names wrap, the header grows, nothing is cut */
+@media (max-width: 1279px) {
+  .header .brand-emblem { width: 48px; }
+  .header .brand-text { max-width: 440px; }
+}
+@media (max-width: 760px) {
+  .header .header-in { min-height: 64px; gap: 8px; }
+  .header .brand { gap: 10px; flex: 1 1 0; }
+  .header .brand-emblem { width: 40px; }
+  .header .brand-text { max-width: none; gap: 2px; }
+  .header .brand-name { font-size: clamp(13px, 4vw, 17px); }
+  .header .brand-org { font-size: clamp(10px, 3vw, 13px); }
+  .header .brand-divider { margin: 2px 0; }
+}
