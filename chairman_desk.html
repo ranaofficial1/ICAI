@@ -257,6 +257,21 @@
   .lt-first::first-letter{font-size:3.8rem}
 }
 
+/* ===== Hero: mobile fix (chip, heading and button no longer clip) ===== */
+@media(max-width:640px){
+  .ap-hero{overflow:hidden;overflow:clip}
+  .ap-hero .ap-hero-grid{padding-block:36px 88px}
+  .ap-hero .ap-hero-copy{max-width:100%;min-width:0}
+  .ap-hero .ap-chip{max-width:100%;white-space:normal;line-height:1.4;align-items:flex-start;text-align:left}
+  .ap-hero .ap-chip .ap-dot{flex:none;margin-top:.35em}
+  .ap-hero h1{font-size:clamp(1.9rem,9.2vw,2.6rem);line-height:1.12;overflow-wrap:anywhere}
+  .ap-hero h1 .ap-line{display:block;max-width:100%;padding-bottom:.12em}
+  .ap-hero .ap-rotor{flex-wrap:wrap;max-width:100%}
+  .ap-hero .ap-lede{max-width:100%}
+  .ap-hero .ap-cta{display:flex;flex-wrap:wrap;gap:12px;max-width:100%}
+  .ap-hero .ap-btn{max-width:100%;white-space:normal;justify-content:center;text-align:center;padding-inline:20px}
+}
+
   </style>
 <link rel="stylesheet" href="assests/css/header.css" />
   </head>
