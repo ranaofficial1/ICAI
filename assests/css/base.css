@@ -8839,3 +8839,43 @@
       }
     }
   
+
+/* =====================================================================
+   HERO: mobile responsive fix (all pages)
+   ===================================================================== */
+@media (max-width:900px){
+  /* 1fr = minmax(auto,1fr): a long word stretched the column past the screen
+     and the hero's overflow:hidden then cut the chip, heading and button */
+  .ap-hero-grid{grid-template-columns:minmax(0,1fr)}
+  .ap-hero .ap-hero-copy{min-width:0;max-width:100%}
+}
+
+@media (max-width:640px){
+  .ap-hero-grid{padding-block:32px 88px}
+
+  /* breadcrumb: one line, swipe sideways if long (no more stacked items) */
+  .ap-hero .ap-crumb{
+    flex-wrap:nowrap;gap:6px;max-width:100%;
+    font-size:.82rem;white-space:nowrap;
+    overflow-x:auto;overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;-ms-overflow-style:none;
+    padding-bottom:2px
+  }
+  .ap-hero .ap-crumb::-webkit-scrollbar{display:none}
+  .ap-hero .ap-crumb li{flex:none;white-space:nowrap}
+  .ap-hero .ap-crumb li+li::before{margin-right:6px}
+
+  /* chip: wraps instead of running off screen */
+  .ap-chip{max-width:100%;white-space:normal;line-height:1.35;align-items:flex-start;border-radius:18px;text-align:left}
+  .ap-chip .ap-dot{flex:none;margin-top:.3em}
+
+  /* heading: fits the screen, never clipped */
+  .ap-hero .ap-hero-copy h1{font-size:clamp(2rem,9.5vw,2.8rem);line-height:1.06;letter-spacing:-.03em;overflow-wrap:anywhere}
+  .ap-line{display:block;max-width:100%;padding-bottom:.14em}
+  .ap-line>span{max-width:100%}
+
+  /* buttons: stay inside the container */
+  .ap-cta{gap:12px}
+  .ap-btn{white-space:normal;max-width:100%;padding:14px 20px;justify-content:center;text-align:center}
+}
